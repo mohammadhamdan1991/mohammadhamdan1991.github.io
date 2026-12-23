@@ -1,0 +1,81 @@
+{
+  "name": "1Pic1word",
+  "icon": "/icon.png",
+  "date": "2026-12-23",
+  "tag": [
+    "300 photos · 15 chapters",
+    "٣٠٠ صورة · ١٥ فصلاً"
+  ],
+  "headline": [
+    "One close-up. One word.",
+    "صورة مقرّبة. كلمة واحدة."
+  ],
+  "description": [
+    "Can you recognise an object from just one detail? Tap the letters to spell your guess. Try the daily puzzle or play offline in eight languages, including English and Arabic.",
+    "هل تعرف الشيء من تفصيلة واحدة؟ اضغط على الحروف لتكوين الكلمة. جرّب تحدّي اليوم أو العب دون إنترنت بثماني لغات، منها العربية والإنجليزية."
+  ],
+  "availability": [
+    "Coming to iPhone, iPad and Android",
+    "قريباً على آيفون وآيباد وأندرويد"
+  ],
+  "stores": {},
+  "support": [
+    [
+      "Stuck on a photo?",
+      "صعب عليك اللغز؟",
+      "Use Hints to reveal a letter, remove an extra letter or see more of the photo. Check the coin cost before tapping.",
+      "استخدم التلميحات لكشف حرف أو حذف حرف زائد أو رؤية جزء أكبر من الصورة. تفقّد تكلفة التلميح قبل الضغط عليه."
+    ],
+    [
+      "Where is my progress?",
+      "أين تقدّمي؟",
+      "Progress stays on this device. Resetting progress or deleting the app can erase it.",
+      "تقدّمك محفوظ على جهازك. قد تفقده عند إعادة ضبط التقدّم أو حذف اللعبة."
+    ]
+  ],
+  "links": {
+    "Google": "https://policies.google.com/technologies/partner-sites",
+    "AppLovin": "https://www.applovin.com/privacy/",
+    "Unity": "https://unity.com/legal/privacy-policy",
+    "Meta": "https://www.facebook.com/privacy/policy/",
+    "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  },
+  "privacy": [
+    [
+      "Your game data",
+      "بيانات اللعب",
+      "This version has no player accounts. Progress, settings and coins are stored locally. You can reset progress in Settings or remove local game data through your device. Device backups may retain copies.",
+      "هذا الإصدار لا يتطلب حساباً. يُحفظ التقدم والإعدادات والعملات على الجهاز. يمكنك إعادة ضبط التقدم من الإعدادات أو إزالة بيانات اللعبة من جهازك. قد تبقى نسخ ضمن النسخ الاحتياطية للجهاز."
+    ],
+    [
+      "Advertising",
+      "الإعلانات",
+      "The game uses Google AdMob and includes software from AppLovin, Unity Ads and Meta Audience Network. Depending on your device, region, choices and active providers, these services may process IP addresses, approximate location, advertising and device identifiers, device details, app and ad interactions, purchase history, crash reports and diagnostics. They use data to deliver and measure ads, prevent fraud and maintain their services. Some components can store data on launch.",
+      "تستخدم اللعبة Google AdMob وتتضمن برمجيات من AppLovin وUnity Ads وMeta Audience Network. حسب جهازك ومنطقتك وخياراتك والشركات المفعّلة، قد تعالج هذه الخدمات عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وسجل الشراء وتقارير الأعطال والتشخيص. تُستخدم البيانات لعرض الإعلانات وقياسها ومنع الاحتيال وتشغيل الخدمات. قد تخزّن بعض المكونات بيانات عند بدء التشغيل."
+    ],
+    [
+      "Your choices",
+      "خياراتك",
+      "Where available, use Ad privacy choices in Settings to review consent. You can also manage tracking on iOS or your advertising ID on Android. Each provider describes retention and deletion options in its privacy policy.",
+      "يمكنك مراجعة موافقتك من خيارات خصوصية الإعلانات في الإعدادات عند توفرها. يمكنك كذلك إدارة التتبع على أجهزة آبل أو معرّف الإعلان على أندرويد. توضّح سياسة كل شركة مدة الاحتفاظ بالبيانات وخيارات الحذف."
+    ],
+    [
+      "Website hosting",
+      "استضافة الموقع",
+      "GitHub Pages hosts this site and logs visitor IP addresses for security. The website uses no advertising scripts.",
+      "تستضيف GitHub Pages هذا الموقع وتسجّل عناوين الإنترنت لأغراض الأمان. لا يستخدم الموقع برمجيات إعلانية."
+    ],
+    [
+      "Children",
+      "الأطفال",
+      "The game is not directed to children under 13.",
+      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً."
+    ],
+    [
+      "Support and data requests",
+      "الدعم وطلبات البيانات",
+      "Our public GitHub support page accepts questions about privacy and deletion. Posts and your GitHub username may remain visible until removed. Never post personal details. For data held by an advertising provider, use its privacy link below.",
+      "تستقبل صفحة الدعم العامة على GitHub أسئلة الخصوصية والحذف. قد تبقى رسائلك واسم مستخدم GitHub ظاهرين حتى إزالتها. لا تنشر بيانات شخصية. لطلبات تخصّ بيانات تحتفظ بها شركة إعلانات، استخدم رابط خصوصيتها أدناه."
+    ]
+  ]
+}
