@@ -43,7 +43,8 @@ for lang in ('en', 'ar'):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · {studio}</title>
 <link rel="alternate" hreflang="{other}" href="{folder}{alternate}">
-<link rel="stylesheet" href="/site.css">
+<link rel="icon" href="/mascot.png">
+<link rel="stylesheet" href="/site.css?v=flutter">
 </head>
 <body>
 <nav><a class="brand" href="{url('/')}" dir="ltr"><b>H</b> {studio}</a>{switch}</nav>
@@ -70,15 +71,19 @@ for lang in ('en', 'ar'):
         links = link(url(base+'support/'), help_title) + link(url(base+'privacy/'), policy)
         back = link(url(base), name)
         logo = f'<img width="320" height="320" src="{esc(game["icon"])}" alt="">'
+        if slug == '1pic1word':
+            title = '<img class="logo" src="/wordmark.png" alt="1Pic1word" width="384" height="118">'
+            board = t('mystery', 'mystery-ar')
+            logo = f'<div class="showcase" aria-hidden="true"><i>ϟ</i><i>★</i><img src="/{board}.png" width="280" height="250" alt=""></div>'
         tag = f'<span class="tag">{esc(t(*game["tag"]))}</span>'
         desc = esc(t(*game['description']))
         headline = esc(t(*game['headline']))
         stores = ''.join(link(u, label, 'btn') for label,u in game['stores'].items())
         available = stores or f'<strong>{esc(t(*game["availability"]))}</strong>'
-        cards.append(f'''<section class="hero"><div>{tag}<h2>{title}</h2><p>{headline}</p>
-{link(url(base), t("Explore the game", "اكتشف اللعبة"), "btn")}</div>{logo}</section>''')
-        render(base, name, f'''<section class="hero"><div>{tag}<h1>{title}</h1>
-<h2>{headline}</h2><p>{desc}</p>{available}<div class="links">{links}</div></div>{logo}</section>''', links)
+        cards.append(f'''<section class="hero"><div><h2>{title}</h2>{tag}{logo}<p>{headline}</p>
+{link(url(base), t("Explore the game", "اكتشف اللعبة"), "btn")}</div></section>''')
+        render(base, name, f'''<section class="hero"><div><h1>{title}</h1>{tag}{logo}
+<h2>{headline}</h2><p>{desc}</p>{available}<div class="links">{links}</div></div></section>''', link(url('/'),t('All games','كل الألعاب')))
         contact = link(support, t('Public support on GitHub', 'الدعم العام على GitHub'), 'btn')
         note = t('Include your game, device model and level. Posts are public. Do not include personal information.', 'اذكر اللعبة وطراز جهازك ورقم المستوى. البلاغات علنية، فلا تذكر أي معلومات شخصية.')
         render(base+'support/', name+' · '+help_title, f'''<article>{back}<h1>{help_title}</h1>
@@ -89,5 +94,5 @@ for lang in ('en', 'ar'):
 <p>{studio} · {game["date"]}</p>{sections(game['privacy'])}
 <p>{providers}</p>{contact}</article>''', back + links, 'privacy-policy' if slug == '1pic1word' else None)
     intro = t('Puzzle games', 'ألعاب الألغاز')
-    render('/', intro, f'<h1 class="intro">{intro}</h1>' + ''.join(cards),
+    render('/', intro, f'<h1 class="sr">{intro}</h1>' + ''.join(cards),
            link(support, t('Studio support', 'دعم الاستوديو')))
