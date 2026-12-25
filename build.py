@@ -80,7 +80,8 @@ for lang in ('en', 'ar'):
         headline = esc(t(*game['headline']))
         stores = ''.join(link(u, label, 'btn') for label,u in game['stores'].items())
         available = stores or f'<strong>{esc(t(*game["availability"]))}</strong>'
-        cards.append(f'''<section class="hero"><div><h2>{title}</h2>{tag}{logo}<p>{headline}</p>
+        if not game.get('hidden'):  # Not on the home page yet
+            cards.append(f'''<section class="hero"><div><h2>{title}</h2>{tag}{logo}<p>{headline}</p>
 {link(url(base), t("Explore the game", "اكتشف اللعبة"), "btn")}</div></section>''')
         render(base, name, f'''<section class="hero"><div><h1>{title}</h1>{tag}{logo}
 <h2>{headline}</h2><p>{desc}</p>{available}<div class="links">{links}</div></div></section>''', link(url('/'),t('All games','كل الألعاب')))

@@ -1,0 +1,87 @@
+{
+  "name": "Purl",
+  "icon": "/games/purl/icon.png",
+  "date": "2026-12-25",
+  "hidden": true,
+  "tag": [
+    "1,000 levels · 25 worlds",
+    "١٠٠٠ مرحلة · ٢٥ عالماً"
+  ],
+  "headline": [
+    "One thread. Every tile.",
+    "خيط واحد. كل المربعات."
+  ],
+  "description": [
+    "Pull a yarn thread from the first button through every tile, and finish on the last one. Pom the kitten helps when you get stuck. Play offline, with a new puzzle every day.",
+    "اسحب خيط الصوف من الزر الأول عبر كل المربعات، وانتهِ عند الزر الأخير. تساعدك القطة بوم عندما تتعثّر. العب دون إنترنت، مع لغز جديد كل يوم."
+  ],
+  "availability": [
+    "Coming to iPhone, iPad and Android",
+    "قريباً على آيفون وآيباد وأندرويد"
+  ],
+  "stores": {},
+  "support": [
+    [
+      "Stuck on a puzzle?",
+      "صعب عليك اللغز؟",
+      "Ask Pom for a hint. Pom shows the next tiles, and takes the thread back first if you took a wrong turn.",
+      "اطلب تلميحاً من بوم. تعرض لك المربعات التالية، وتعيد الخيط أولاً إذا سلكت طريقاً خاطئاً."
+    ],
+    [
+      "Where is my progress?",
+      "أين تقدّمي؟",
+      "Progress stays on this device. If you use Game Center or Play Games, a copy can also be saved in your iCloud or Google account.",
+      "تقدّمك محفوظ على جهازك. إذا كنت تستخدم Game Center أو Play Games، فقد تُحفظ نسخة أيضاً في حسابك على iCloud أو جوجل."
+    ]
+  ],
+  "links": {
+    "Google": "https://policies.google.com/technologies/partner-sites",
+    "Google Play Games": "https://policies.google.com/privacy",
+    "Apple Game Center": "https://www.apple.com/legal/privacy/data/en/game-center/",
+    "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  },
+  "privacy": [
+    [
+      "Your game data",
+      "بيانات اللعب",
+      "Progress, settings and hints are stored on your device. We run no player accounts or game servers. You can reset progress in Settings or remove local game data through your device. Device backups may retain copies.",
+      "يُحفظ التقدم والإعدادات والتلميحات على جهازك. لا ندير حسابات لاعبين ولا خوادم للعبة. يمكنك إعادة ضبط التقدم من الإعدادات أو إزالة بيانات اللعبة من جهازك. قد تبقى نسخ ضمن النسخ الاحتياطية للجهاز."
+    ],
+    [
+      "Game Center and Play Games",
+      "Game Center وPlay Games",
+      "Where available, the game signs in to Apple Game Center or Google Play Games when it starts. It then saves a copy of your progress in your iCloud or Google account, and sends your scores and achievements to Apple or Google. Other players may see them with your player name, depending on your settings there. You can switch this off in Settings. The cloud copy, scores and achievements can remain after a reset or after switching it off. Manage or delete them through your Apple or Google account.",
+      "عند توفر الخدمة، تسجّل اللعبة الدخول إلى Game Center من آبل أو Play Games من جوجل عند بدء التشغيل. ثم تحفظ نسخة من تقدّمك في حسابك على iCloud أو جوجل، وترسل نتائجك وإنجازاتك إلى آبل أو جوجل. قد يراها لاعبون آخرون مع اسمك في الخدمة حسب إعداداتك هناك. يمكنك إيقاف ذلك من الإعدادات. قد تبقى النسخة السحابية والنتائج والإنجازات بعد إعادة الضبط أو الإيقاف. يمكنك إدارتها أو حذفها من حسابك لدى آبل أو جوجل."
+    ],
+    [
+      "Advertising",
+      "الإعلانات",
+      "The game shows ads from Google AdMob. Depending on your device, region and choices, Google may process your IP address and approximate location, advertising and device identifiers, device details, app and ad interactions, and diagnostics. It uses this data to deliver and measure ads, prevent fraud and maintain its service.",
+      "تعرض اللعبة إعلانات من Google AdMob. حسب جهازك ومنطقتك وخياراتك، قد تعالج جوجل عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وبيانات التشخيص. تُستخدم هذه البيانات لعرض الإعلانات وقياسها ومنع الاحتيال وتشغيل الخدمة."
+    ],
+    [
+      "Your choices",
+      "خياراتك",
+      "Where available, use Ad privacy choices in Settings to review consent. You can also manage tracking on iOS or your advertising ID on Android. Google describes retention and deletion options in its privacy policy.",
+      "يمكنك مراجعة موافقتك من خيارات خصوصية الإعلانات في الإعدادات عند توفرها. يمكنك كذلك إدارة التتبع على أجهزة آبل أو معرّف الإعلان على أندرويد. توضّح سياسة جوجل مدة الاحتفاظ بالبيانات وخيارات الحذف."
+    ],
+    [
+      "Website hosting",
+      "استضافة الموقع",
+      "GitHub Pages hosts this site and logs visitor IP addresses for security. The website uses no advertising scripts.",
+      "تستضيف GitHub Pages هذا الموقع وتسجّل عناوين الإنترنت لأغراض الأمان. لا يستخدم الموقع برمجيات إعلانية."
+    ],
+    [
+      "Children",
+      "الأطفال",
+      "The game is not directed to children under 13.",
+      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً."
+    ],
+    [
+      "Support and data requests",
+      "الدعم وطلبات البيانات",
+      "Our public GitHub support page accepts questions about privacy and deletion. Posts and your GitHub username may remain visible until removed. Never post personal details. For data held by Google or Apple, use their privacy links below.",
+      "تستقبل صفحة الدعم العامة على GitHub أسئلة الخصوصية والحذف. قد تبقى رسائلك واسم مستخدم GitHub ظاهرين حتى إزالتها. لا تنشر بيانات شخصية. لطلبات تخصّ بيانات تحتفظ بها جوجل أو آبل، استخدم روابط الخصوصية أدناه."
+    ]
+  ]
+}
