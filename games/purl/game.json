@@ -1,7 +1,7 @@
 {
   "name": "Purl",
   "icon": "/games/purl/icon.png",
-  "date": "2026-12-25",
+  "date": "2026-12-27",
   "hidden": true,
   "tag": [
     "1,000 levels · 25 worlds",
@@ -35,7 +35,7 @@
     ]
   ],
   "links": {
-    "Google": "https://policies.google.com/technologies/partner-sites",
+    "Unity": "https://unity.com/legal/game-player-and-app-user-privacy-policy",
     "Google Play Games": "https://policies.google.com/privacy",
     "Apple Game Center": "https://www.apple.com/legal/privacy/data/en/game-center/",
     "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
@@ -56,14 +56,14 @@
     [
       "Advertising",
       "الإعلانات",
-      "The game shows ads from Google AdMob. Depending on your device, region and choices, Google may process your IP address and approximate location, advertising and device identifiers, device details, app and ad interactions, and diagnostics. It uses this data to deliver and measure ads, prevent fraud and maintain its service.",
-      "تعرض اللعبة إعلانات من Google AdMob. حسب جهازك ومنطقتك وخياراتك، قد تعالج جوجل عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وبيانات التشخيص. تُستخدم هذه البيانات لعرض الإعلانات وقياسها ومنع الاحتيال وتشغيل الخدمة."
+      "The game is free and shows ads through Unity LevelPlay and Unity Ads. To choose, show and measure ads, and to prevent fraud, Unity may collect your IP address, which gives an approximate location, device identifiers such as the advertising ID, how you interact with ads and the app, such as launches, taps and video views, purchase history, performance and diagnostic information, and other device and usage details, such as model, language and time spent in the app. Unity may share this with its affiliates and advertising partners. Unity's privacy policy, linked below, says how Unity uses it, how long it keeps it and how to ask for its deletion.",
+      "اللعبة مجانية وتعرض إعلانات عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تجمع Unity عنوان الإنترنت الذي يدل على موقعك التقريبي، ومعرّفات الجهاز مثل معرّف الإعلانات، وتفاعلك مع الإعلانات والتطبيق مثل التشغيل والنقرات ومشاهدة الفيديو، وسجل المشتريات، ومعلومات الأداء والتشخيص، وتفاصيل أخرى عن الجهاز والاستخدام مثل الطراز واللغة ومدة الاستخدام. وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان. توضّح سياسة خصوصية Unity، ورابطها أدناه، كيف تستخدمها وكم تحتفظ بها وكيف تطلب حذفها."
     ],
     [
       "Your choices",
       "خياراتك",
-      "Where available, use Ad privacy choices in Settings to review consent. You can also manage tracking on iOS or your advertising ID on Android. Google describes retention and deletion options in its privacy policy.",
-      "يمكنك مراجعة موافقتك من خيارات خصوصية الإعلانات في الإعدادات عند توفرها. يمكنك كذلك إدارة التتبع على أجهزة آبل أو معرّف الإعلان على أندرويد. توضّح سياسة جوجل مدة الاحتفاظ بالبيانات وخيارات الحذف."
+      "The game asks whether ads may be chosen for you. If you say no, you still see ads and we tell Unity not to personalize them. Change your answer in the game's Settings, under \"Ads chosen for you\". On an iPhone you can also use Settings, Privacy & Security, Tracking. On Android you can delete the advertising ID in Settings, Privacy, Ads.",
+      "تسألك اللعبة إن كنت تسمح باختيار إعلانات لك. إذا رفضت فستظل ترى الإعلانات، ونطلب من Unity عدم تخصيصها. يمكنك تغيير جوابك من إعدادات اللعبة، تحت «إعلانات مختارة لك». على آيفون يمكنك كذلك استخدام الإعدادات، الخصوصية والأمن، التتبع. وعلى أندرويد يمكنك حذف معرّف الإعلانات من الإعدادات، الخصوصية، الإعلانات."
     ],
     [
       "Website hosting",
@@ -80,8 +80,8 @@
     [
       "Support and data requests",
       "الدعم وطلبات البيانات",
-      "Our public GitHub support page accepts questions about privacy and deletion. Posts and your GitHub username may remain visible until removed. Never post personal details. For data held by Google or Apple, use their privacy links below.",
-      "تستقبل صفحة الدعم العامة على GitHub أسئلة الخصوصية والحذف. قد تبقى رسائلك واسم مستخدم GitHub ظاهرين حتى إزالتها. لا تنشر بيانات شخصية. لطلبات تخصّ بيانات تحتفظ بها جوجل أو آبل، استخدم روابط الخصوصية أدناه."
+      "Our public GitHub support page accepts questions about privacy and deletion. Posts and your GitHub username may remain visible until removed. Never post personal details. For data held by Unity, Google or Apple, use their privacy links below.",
+      "تستقبل صفحة الدعم العامة على GitHub أسئلة الخصوصية والحذف. قد تبقى رسائلك واسم مستخدم GitHub ظاهرين حتى إزالتها. لا تنشر بيانات شخصية. لطلبات تخصّ بيانات تحتفظ بها Unity أو جوجل أو آبل، استخدم روابط الخصوصية أدناه."
     ]
   ]
 }
