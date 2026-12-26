@@ -1,7 +1,7 @@
 {
   "name": "1Pic1word",
   "icon": "/icon.png",
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "tag": [
     "500 photos · 25 chapters",
     "٥٠٠ صورة · ٢٥ فصلاً"
@@ -34,10 +34,7 @@
     ]
   ],
   "links": {
-    "Google": "https://policies.google.com/technologies/partner-sites",
-    "AppLovin": "https://www.applovin.com/privacy/",
-    "Unity": "https://unity.com/legal/privacy-policy",
-    "Meta": "https://www.facebook.com/privacy/policy/",
+    "Unity": "https://unity.com/legal/game-player-and-app-user-privacy-policy",
     "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
   },
   "privacy": [
@@ -50,14 +47,14 @@
     [
       "Advertising",
       "الإعلانات",
-      "The game uses Google AdMob and includes software from AppLovin, Unity Ads and Meta Audience Network. Depending on your device, region, choices and active providers, these services may process IP addresses, approximate location, advertising and device identifiers, device details, app and ad interactions, purchase history, crash reports and diagnostics. They use data to deliver and measure ads, prevent fraud and maintain their services. Some components can store data on launch.",
-      "تستخدم اللعبة Google AdMob وتتضمن برمجيات من AppLovin وUnity Ads وMeta Audience Network. حسب جهازك ومنطقتك وخياراتك والشركات المفعّلة، قد تعالج هذه الخدمات عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وسجل الشراء وتقارير الأعطال والتشخيص. تُستخدم البيانات لعرض الإعلانات وقياسها ومنع الاحتيال وتشغيل الخدمات. قد تخزّن بعض المكونات بيانات عند بدء التشغيل."
+      "The game shows ads through Unity LevelPlay and Unity Ads. To choose, deliver and measure ads and prevent fraud, Unity may process IP addresses, approximate location, advertising and device identifiers, device details, app and ad interactions, purchase history and diagnostics, and may share data with its affiliates and advertising partners.",
+      "تعرض اللعبة الإعلانات عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تعالج Unity عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وسجل الشراء وبيانات التشخيص، وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان."
     ],
     [
       "Your choices",
       "خياراتك",
-      "Where available, use Ad privacy choices in Settings to review consent. You can also manage tracking on iOS or your advertising ID on Android. Each provider describes retention and deletion options in its privacy policy.",
-      "يمكنك مراجعة موافقتك من خيارات خصوصية الإعلانات في الإعدادات عند توفرها. يمكنك كذلك إدارة التتبع على أجهزة آبل أو معرّف الإعلان على أندرويد. توضّح سياسة كل شركة مدة الاحتفاظ بالبيانات وخيارات الحذف."
+      "The game asks whether ads may be personalized for you. If you decline, you still see ads and we ask Unity not to personalize them. Change your answer in the game's Settings. You can also manage tracking on iOS or your advertising ID on Android. Unity's privacy policy describes how long it keeps data and how to request deletion.",
+      "تسألك اللعبة إن كنت تسمح بتخصيص الإعلانات لك. إذا رفضت فستظل ترى الإعلانات، وسنطلب من Unity عدم تخصيصها. يمكنك تغيير إجابتك من إعدادات اللعبة. يمكنك كذلك إدارة التتبع على أجهزة آبل أو معرّف الإعلان على أندرويد. توضّح سياسة خصوصية Unity مدة الاحتفاظ بالبيانات وطريقة طلب حذفها."
     ],
     [
       "Website hosting",
