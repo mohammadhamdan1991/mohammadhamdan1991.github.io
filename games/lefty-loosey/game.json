@@ -1,7 +1,7 @@
 {
   "name": "Lefty Loosey",
   "icon": "/games/lefty-loosey/icon.png",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "hidden": true,
   "tag": [
     "1,000 levels · 100 worlds",
@@ -48,8 +48,8 @@
     [
       "Advertising",
       "الإعلانات",
-      "The game shows ads through Unity LevelPlay and Unity Ads. To choose, deliver and measure ads and prevent fraud, Unity may process IP addresses, approximate location, advertising and device identifiers, device details, app and ad interactions, purchase history and diagnostics, and may share data with its affiliates and advertising partners.",
-      "تعرض اللعبة الإعلانات عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تعالج Unity عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وسجل الشراء وبيانات التشخيص، وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان."
+      "The game shows ads to players who are 18 or older, through Unity LevelPlay and Unity Ads. To choose, deliver and measure ads and prevent fraud, Unity may process IP addresses, approximate location, advertising and device identifiers, device details, app and ad interactions, purchase history and diagnostics, and may share data with its affiliates and advertising partners.",
+      "تعرض اللعبة الإعلانات لمن عمره ١٨ عاماً أو أكثر عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تعالج Unity عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وسجل الشراء وبيانات التشخيص، وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان."
     ],
     [
       "Your choices",
@@ -64,10 +64,10 @@
       "تستضيف GitHub Pages هذا الموقع وتسجّل عناوين الإنترنت لأغراض الأمان. لا يستخدم الموقع برمجيات إعلانية."
     ],
     [
-      "Children",
-      "الأطفال",
-      "The game is not directed to children under 13.",
-      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً."
+      "Children and your date of birth",
+      "الأطفال وتاريخ ميلادك",
+      "The game is not directed to children under 13. When you first open it, it asks for your date of birth. The date is used once, on your device, to work out whether you are 18 or older. Only that yes or no is stored on your device. The date itself is not stored and not sent to anyone. If you are under 18, the game shows no ads and does not start the software of Unity, so Unity receives nothing from the game.",
+      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً. عند فتحها أول مرة تسألك عن تاريخ ميلادك. يُستخدم التاريخ مرة واحدة على جهازك لمعرفة إن كان عمرك ١٨ عاماً أو أكثر، ولا يُحفظ على جهازك إلا الجواب: نعم أو لا. أما التاريخ نفسه فلا يُحفظ ولا يُرسل إلى أحد. إذا كان عمرك أقل من ١٨ عاماً فلن تعرض اللعبة إعلانات ولن تشغّل برمجيات Unity، فلا يصل إلى Unity شيء من اللعبة."
     ],
     [
       "Support and data requests",
