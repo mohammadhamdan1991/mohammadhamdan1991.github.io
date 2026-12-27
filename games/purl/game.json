@@ -56,14 +56,14 @@
     [
       "Advertising",
       "الإعلانات",
-      "The game is free and shows ads through Unity LevelPlay and Unity Ads. To choose, show and measure ads, and to prevent fraud, Unity may collect your IP address, which gives an approximate location, device identifiers such as the advertising ID, how you interact with ads and the app, such as launches, taps and video views, purchase history, performance and diagnostic information, and other device and usage details, such as model, language and time spent in the app. Unity may share this with its affiliates and advertising partners. Unity's privacy policy, linked below, says how Unity uses it, how long it keeps it and how to ask for its deletion.",
-      "اللعبة مجانية وتعرض إعلانات عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تجمع Unity عنوان الإنترنت الذي يدل على موقعك التقريبي، ومعرّفات الجهاز مثل معرّف الإعلانات، وتفاعلك مع الإعلانات والتطبيق مثل التشغيل والنقرات ومشاهدة الفيديو، وسجل المشتريات، ومعلومات الأداء والتشخيص، وتفاصيل أخرى عن الجهاز والاستخدام مثل الطراز واللغة ومدة الاستخدام. وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان. توضّح سياسة خصوصية Unity، ورابطها أدناه، كيف تستخدمها وكم تحتفظ بها وكيف تطلب حذفها."
+      "The game is free. It shows ads to players who are 18 or older, through Unity LevelPlay and Unity Ads. To choose, show and measure ads, and to prevent fraud, Unity may collect your IP address, which gives an approximate location, device identifiers such as the advertising ID, how you interact with ads and the app, such as launches, taps and video views, purchase history, performance and diagnostic information, and other device and usage details, such as model, language and time spent in the app. Unity may share this with its affiliates and advertising partners. Unity's privacy policy, linked below, says how Unity uses it, how long it keeps it and how to ask for its deletion.",
+      "اللعبة مجانية، وتعرض الإعلانات لمن عمره ١٨ عاماً أو أكثر عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تجمع Unity عنوان الإنترنت الذي يدل على موقعك التقريبي، ومعرّفات الجهاز مثل معرّف الإعلانات، وتفاعلك مع الإعلانات والتطبيق مثل التشغيل والنقرات ومشاهدة الفيديو، وسجل المشتريات، ومعلومات الأداء والتشخيص، وتفاصيل أخرى عن الجهاز والاستخدام مثل الطراز واللغة ومدة الاستخدام. وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان. توضّح سياسة خصوصية Unity، ورابطها أدناه، كيف تستخدمها وكم تحتفظ بها وكيف تطلب حذفها."
     ],
     [
       "Your choices",
       "خياراتك",
-      "The game asks whether ads may be chosen for you. If you say no, you still see ads and we tell Unity not to personalize them. Change your answer in the game's Settings, under \"Ads chosen for you\". On an iPhone you can also use Settings, Privacy & Security, Tracking. On Android you can delete the advertising ID in Settings, Privacy, Ads.",
-      "تسألك اللعبة إن كنت تسمح باختيار إعلانات لك. إذا رفضت فستظل ترى الإعلانات، ونطلب من Unity عدم تخصيصها. يمكنك تغيير جوابك من إعدادات اللعبة، تحت «إعلانات مختارة لك». على آيفون يمكنك كذلك استخدام الإعدادات، الخصوصية والأمن، التتبع. وعلى أندرويد يمكنك حذف معرّف الإعلانات من الإعدادات، الخصوصية، الإعلانات."
+      "If you are 18 or older, the game asks whether ads may be chosen for you. If you say no, you still see ads and we tell Unity not to personalize them. Change your answer in the game's Settings, under \"Ads chosen for you\". On an iPhone you can also use Settings, Privacy & Security, Tracking. On Android you can delete the advertising ID in Settings, Privacy, Ads.",
+      "إذا كان عمرك ١٨ عاماً أو أكثر، تسألك اللعبة إن كنت تسمح باختيار إعلانات لك. إذا رفضت فستظل ترى الإعلانات، ونطلب من Unity عدم تخصيصها. يمكنك تغيير جوابك من إعدادات اللعبة، تحت «إعلانات مختارة لك». على آيفون يمكنك كذلك استخدام الإعدادات، الخصوصية والأمن، التتبع. وعلى أندرويد يمكنك حذف معرّف الإعلانات من الإعدادات، الخصوصية، الإعلانات."
     ],
     [
       "Website hosting",
@@ -72,10 +72,10 @@
       "تستضيف GitHub Pages هذا الموقع وتسجّل عناوين الإنترنت لأغراض الأمان. لا يستخدم الموقع برمجيات إعلانية."
     ],
     [
-      "Children",
-      "الأطفال",
-      "The game is not directed to children under 13.",
-      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً."
+      "Children and your date of birth",
+      "الأطفال وتاريخ ميلادك",
+      "The game is not directed to children under 13. When you first open it, it asks for your date of birth. The date is used once, on your device, to work out whether you are 18 or older. Only that yes or no is stored on your device. The date itself is not stored and not sent to anyone. If you are under 18, the game shows no ads and does not start the software of Unity, so Unity receives nothing from the game.",
+      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً. عند فتحها أول مرة تسألك عن تاريخ ميلادك. يُستخدم التاريخ مرة واحدة على جهازك لمعرفة إن كان عمرك ١٨ عاماً أو أكثر، ولا يُحفظ على جهازك إلا الجواب: نعم أو لا. أما التاريخ نفسه فلا يُحفظ ولا يُرسل إلى أحد. إذا كان عمرك أقل من ١٨ عاماً فلن تعرض اللعبة إعلانات ولن تشغّل برمجيات Unity، فلا يصل إلى Unity شيء من اللعبة."
     ],
     [
       "Support and data requests",
