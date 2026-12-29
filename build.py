@@ -21,6 +21,71 @@ def link(url, label, style=''):
     return f'<a class="{style}" href="{esc(url)}">{esc(label)}</a>'
 
 
+def render_policies(slug, game):
+    pages = game['privacy']
+    folder = f'/{slug}/privacy/'
+    target = Path(folder.strip('/'))
+    target.mkdir(exist_ok=True, parents=True)
+    files = {lang: 'index.html' if lang == 'en' else f"index-{lang.split('-')[0]}.html"
+             for lang in pages}
+    assert len(set(files.values())) == len(files)
+    urls = {lang: folder + ('' if lang == 'en' else file) for lang, file in files.items()}
+    alternates = '\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{url}">'
+                           for lang, url in urls.items())
+    providers = ' · '.join(link(url, label) for label, url in game['links'].items())
+    for lang, page in pages.items():
+        ar = lang == 'ar'
+        direction = 'rtl' if ar else 'ltr'
+        base = f'/{slug}/' + ('index-ar.html' if ar else '')
+        languages = []
+        for code, item in pages.items():
+            label = esc(item['language'])
+            attrs = f'lang="{code}" dir="auto"'
+            if code == lang:
+                languages.append(f'<strong {attrs} aria-current="page">{label}</strong>')
+            else:
+                languages.append(f'<a {attrs} href="{urls[code]}" hreflang="{code}">{label}</a>')
+        choices = '\n'.join(languages)
+        sections = '\n'.join(f'<h2>{esc(h)}</h2>\n<p>{esc(p)}</p>' for h, p in page['sections'])
+        title = esc(page['title'])
+        name = esc(game['name'])
+        html = f'''<!doctype html>
+<html lang="{lang}" dir="{direction}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{name} · {title} · {studio}</title>
+{alternates}
+<link rel="icon" href="{esc(game['icon'])}">
+<link rel="stylesheet" href="/site.css?v=flutter">
+<style>
+article{{min-width:0}}
+article p{{font:400 1rem/1.7 system-ui,sans-serif}}
+article h1{{font-size:clamp(1.6rem,5vw,2.25rem)}}
+article h2{{font-size:1.25rem}}
+.languages{{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:1.25rem 0;padding-block:1rem;border-block:1px solid #dfd1bb;font:1rem/1.6 system-ui,sans-serif}}
+.languages a,.languages strong{{padding-block:.25rem}}
+.languages strong{{color:#624197}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="{"/index-ar.html" if ar else "/"}" dir="ltr"><b>H</b> {studio}</a><a class="btn" href="{base}" dir="ltr">{name}</a></nav>
+<main><article>
+<h1>{title}</h1>
+<p><bdi>{studio}</bdi> · <time datetime="{game['date']}">{esc(page['updated'])}</time></p>
+<div class="languages" dir="ltr">
+{choices}
+</div>
+{sections}
+<p dir="ltr">{providers}</p>
+{link(support, page['contact'], 'btn')}
+</article></main>
+<footer><span dir="ltr">© 2026 {studio}</span>{link(base, game['name'])}</footer>
+</body></html>
+'''
+        (target / files[lang]).write_text(html)
+
+
 for lang in ('en', 'ar'):
     ar = lang == 'ar'
     direction = 'rtl' if ar else 'ltr'
@@ -90,6 +155,10 @@ for lang in ('en', 'ar'):
         render(base+'support/', name+' · '+help_title, f'''<article>{back}<h1>{help_title}</h1>
 {sections(game['support'])}<h2>{t("Report a problem","الإبلاغ عن مشكلة")}</h2><p>{note}</p>{contact}</article>''',
                back + links, 'support' if slug == '1pic1word' else None)
+        if isinstance(game['privacy'], dict):
+            if lang == 'en':
+                render_policies(slug, game)
+            continue
         providers = ' · '.join(link(u, n) for n,u in game['links'].items())
         render(base+'privacy/', name+' · '+policy, f'''<article>{back}<h1>{policy}</h1>
 <p>{studio} · {game["date"]}</p>{sections(game['privacy'])}

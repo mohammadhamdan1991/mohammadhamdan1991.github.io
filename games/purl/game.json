@@ -1,7 +1,7 @@
 {
   "name": "Purl",
   "icon": "/games/purl/icon.png",
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "hidden": true,
   "tag": [
     "1,000 levels · 25 worlds",
@@ -35,53 +35,301 @@
     ]
   ],
   "links": {
-    "Unity": "https://unity.com/legal/game-player-and-app-user-privacy-policy",
-    "Google Play Games": "https://policies.google.com/privacy",
+    "Unity · LevelPlay": "https://unity.com/legal/game-player-and-app-user-privacy-policy",
+    "Google": "https://policies.google.com/privacy",
+    "Firebase": "https://firebase.google.com/support/privacy",
     "Apple Game Center": "https://www.apple.com/legal/privacy/data/en/game-center/",
+    "Apple App Store": "https://www.apple.com/legal/privacy/data/en/app-store/",
     "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
   },
-  "privacy": [
-    [
-      "Your game data",
-      "بيانات اللعب",
-      "Progress, settings and hints are stored on your device. We run no player accounts or game servers. You can reset progress in Settings or remove local game data through your device. Device backups may retain copies.",
-      "يُحفظ التقدم والإعدادات والتلميحات على جهازك. لا ندير حسابات لاعبين ولا خوادم للعبة. يمكنك إعادة ضبط التقدم من الإعدادات أو إزالة بيانات اللعبة من جهازك. قد تبقى نسخ ضمن النسخ الاحتياطية للجهاز."
-    ],
-    [
-      "Game Center and Play Games",
-      "Game Center وPlay Games",
-      "Where available, the game signs in to Apple Game Center or Google Play Games when it starts. It then saves a copy of your progress in your iCloud or Google account, and sends your scores and achievements to Apple or Google. Other players may see them with your player name, depending on your settings there. You can switch this off in Settings. The cloud copy, scores and achievements can remain after a reset or after switching it off. Manage or delete them through your Apple or Google account.",
-      "عند توفر الخدمة، تسجّل اللعبة الدخول إلى Game Center من آبل أو Play Games من جوجل عند بدء التشغيل. ثم تحفظ نسخة من تقدّمك في حسابك على iCloud أو جوجل، وترسل نتائجك وإنجازاتك إلى آبل أو جوجل. قد يراها لاعبون آخرون مع اسمك في الخدمة حسب إعداداتك هناك. يمكنك إيقاف ذلك من الإعدادات. قد تبقى النسخة السحابية والنتائج والإنجازات بعد إعادة الضبط أو الإيقاف. يمكنك إدارتها أو حذفها من حسابك لدى آبل أو جوجل."
-    ],
-    [
-      "Advertising",
-      "الإعلانات",
-      "The game is free. It shows ads to players who are 18 or older, through Unity LevelPlay and Unity Ads. To choose, show and measure ads, and to prevent fraud, Unity may collect your IP address, which gives an approximate location, device identifiers such as the advertising ID, how you interact with ads and the app, such as launches, taps and video views, purchase history, performance and diagnostic information, and other device and usage details, such as model, language and time spent in the app. Unity may share this with its affiliates and advertising partners. Unity's privacy policy, linked below, says how Unity uses it, how long it keeps it and how to ask for its deletion.",
-      "اللعبة مجانية، وتعرض الإعلانات لمن عمره ١٨ عاماً أو أكثر عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تجمع Unity عنوان الإنترنت الذي يدل على موقعك التقريبي، ومعرّفات الجهاز مثل معرّف الإعلانات، وتفاعلك مع الإعلانات والتطبيق مثل التشغيل والنقرات ومشاهدة الفيديو، وسجل المشتريات، ومعلومات الأداء والتشخيص، وتفاصيل أخرى عن الجهاز والاستخدام مثل الطراز واللغة ومدة الاستخدام. وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان. توضّح سياسة خصوصية Unity، ورابطها أدناه، كيف تستخدمها وكم تحتفظ بها وكيف تطلب حذفها."
-    ],
-    [
-      "Your choices",
-      "خياراتك",
-      "If you are 18 or older, the game asks whether ads may be chosen for you. If you say no, you still see ads and we tell Unity not to personalize them. Change your answer in the game's Settings, under \"Ads chosen for you\". On an iPhone you can also use Settings, Privacy & Security, Tracking. On Android you can delete the advertising ID in Settings, Privacy, Ads.",
-      "إذا كان عمرك ١٨ عاماً أو أكثر، تسألك اللعبة إن كنت تسمح باختيار إعلانات لك. إذا رفضت فستظل ترى الإعلانات، ونطلب من Unity عدم تخصيصها. يمكنك تغيير جوابك من إعدادات اللعبة، تحت «إعلانات مختارة لك». على آيفون يمكنك كذلك استخدام الإعدادات، الخصوصية والأمن، التتبع. وعلى أندرويد يمكنك حذف معرّف الإعلانات من الإعدادات، الخصوصية، الإعلانات."
-    ],
-    [
-      "Website hosting",
-      "استضافة الموقع",
-      "GitHub Pages hosts this site and logs visitor IP addresses for security. The website uses no advertising scripts.",
-      "تستضيف GitHub Pages هذا الموقع وتسجّل عناوين الإنترنت لأغراض الأمان. لا يستخدم الموقع برمجيات إعلانية."
-    ],
-    [
-      "Children and your date of birth",
-      "الأطفال وتاريخ ميلادك",
-      "The game is not directed to children under 13. When you first open it, it asks for your date of birth. The date is used once, on your device, to work out whether you are 18 or older. Only that yes or no is stored on your device. The date itself is not stored and not sent to anyone. If you are under 18, the game shows no ads and does not start the software of Unity, so Unity receives nothing from the game.",
-      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً. عند فتحها أول مرة تسألك عن تاريخ ميلادك. يُستخدم التاريخ مرة واحدة على جهازك لمعرفة إن كان عمرك ١٨ عاماً أو أكثر، ولا يُحفظ على جهازك إلا الجواب: نعم أو لا. أما التاريخ نفسه فلا يُحفظ ولا يُرسل إلى أحد. إذا كان عمرك أقل من ١٨ عاماً فلن تعرض اللعبة إعلانات ولن تشغّل برمجيات Unity، فلا يصل إلى Unity شيء من اللعبة."
-    ],
-    [
-      "Support and data requests",
-      "الدعم وطلبات البيانات",
-      "Our public GitHub support page accepts questions about privacy and deletion. Posts and your GitHub username may remain visible until removed. Never post personal details. For data held by Unity, Google or Apple, use their privacy links below.",
-      "تستقبل صفحة الدعم العامة على GitHub أسئلة الخصوصية والحذف. قد تبقى رسائلك واسم مستخدم GitHub ظاهرين حتى إزالتها. لا تنشر بيانات شخصية. لطلبات تخصّ بيانات تحتفظ بها Unity أو جوجل أو آبل، استخدم روابط الخصوصية أدناه."
-    ]
-  ]
+  "privacy": {
+    "en": {
+      "language": "English",
+      "title": "Privacy policy",
+      "updated": "Updated 29 December 2026",
+      "contact": "Public support on GitHub",
+      "sections": [
+        [
+          "Your game and your device",
+          "You can play Purl offline without a Hamdan Studios account. Your device stores your game name, progress, hints and settings. It also keeps counts of hint and ad activity for up to 28 days. Resetting progress keeps your hint balance. Removing app data clears local saves, but backups and synced copies may remain."
+        ],
+        [
+          "Cloud saves and scores",
+          "Where available, Purl tries to sign in to Apple Game Center or Google Play Games at launch. You can turn this off in Settings. Progress, including purchased hint credits and their transaction IDs, may sync through iCloud or Google. Scores and achievements may be visible with your player name. Manage visibility and deletion in your Apple or Google account. Turning sync off does not erase earlier copies."
+        ],
+        [
+          "Advertising",
+          "After your first win, Purl may request ads through Unity LevelPlay, Unity Ads and ironSource. These services may process IP addresses, approximate location, device or advertising identifiers, language, usage, ad views and taps, purchase history and diagnostics. They may share this information with affiliates and partners to deliver and measure ads and prevent fraud. Reward videos are optional."
+        ],
+        [
+          "Your choices and children",
+          "Purl is for a general audience. Current versions do not ask your age. On iPhone and iPad, Purl allows ad tracking only if you authorize it. Change this in Settings → Privacy & Security → Tracking. Otherwise it requests non-personalized ads, as it does on Android. An older version checked your date of birth locally, stored only whether you were 18 or older, and offered ads only to adults. Current versions ignore that answer."
+        ],
+        [
+          "Optional usage analytics",
+          "In versions with Google Analytics for Firebase, collection is off until you opt in. You can turn it off in the game settings without losing access to play. Google may process an app instance identifier, device and language information, approximate region and events such as levels played, hints, rewards and purchases. We use these reports to improve Purl. This choice is separate from ad tracking. Turning it off stops future collection but does not erase earlier reports. Reports can include session length, ad outcomes and shop activity. Switching analytics off also resets the local analytics identifier."
+        ],
+        [
+          "Purchases on Apple devices",
+          "Where offered, Apple processes payments. Purl checks signed transactions, stores transaction IDs to avoid granting hints twice and checks whether you own permanent ad removal. We do not receive your card details. You can restore ad removal in the shop. Used hints cannot be restored. Apple handles payment records and refund requests."
+        ],
+        [
+          "Privacy requests and this site",
+          "GitHub Pages hosts this site and logs IP addresses for security. These pages have no advertising or analytics scripts. For privacy, deletion or child data questions, contact Hamdan Studios using the public support link below. Your GitHub name and posts are public, so do not include personal data. For provider retention periods and requests to access or delete their data, see the policies below."
+        ]
+      ]
+    },
+    "ar": {
+      "language": "العربية",
+      "title": "سياسة الخصوصية",
+      "updated": "آخر تحديث في ٢٩ ديسمبر ٢٠٢٦",
+      "contact": "الدعم العام على GitHub",
+      "sections": [
+        [
+          "لعبتك وجهازك",
+          "يمكنك لعب Purl دون إنترنت أو حساب لدى Hamdan Studios. يحفظ جهازك اسمك في اللعبة وتقدّمك وتلميحاتك وإعداداتك، ويحتفظ بإحصاءات استخدام التلميحات والإعلانات لمدة تصل إلى ٢٨ يومًا. عند تصفير التقدّم يبقى رصيد التلميحات. حذف بيانات التطبيق يزيل الحفظ المحلي، وقد تبقى نسخ احتياطية أو متزامنة."
+        ],
+        [
+          "الحفظ السحابي والنتائج",
+          "عند توفر الخدمة، تحاول اللعبة تسجيل دخولك تلقائيًا عند التشغيل إلى Game Center من Apple أو ألعاب Google Play. يمكنك إيقاف ذلك في إعدادات اللعبة. قد يزامن iCloud أو Google تقدّمك، بما فيه رصيد التلميحات المشتراة ومعرّفات عمليات الشراء. قد تظهر نتائجك وإنجازاتك مع اسمك للاعبين الآخرين. يمكنك إدارة ظهورها وحذفها من حساب Apple أو Google. إيقاف المزامنة لا يحذف النسخ السابقة."
+        ],
+        [
+          "الإعلانات",
+          "بعد فوزك الأول، قد تطلب اللعبة إعلانات عبر Unity LevelPlay وUnity Ads وironSource. قد تعالج هذه الخدمات عنوان الإنترنت وموقعك التقريبي ومعرّفات الجهاز أو الإعلانات واللغة والاستخدام ومشاهدات الإعلانات والنقرات وسجل المشتريات وبيانات التشخيص. وقد تشاركها مع شركات تابعة وشركاء لعرض الإعلانات وقياس أدائها ومنع الاحتيال. مشاهدة فيديوهات المكافآت اختيارية."
+        ],
+        [
+          "خياراتك وخصوصية الأطفال",
+          "اللعبة موجّهة للجمهور العام. لا تسأل الإصدارات الحالية عن عمرك. على آيفون وآيباد، لا تسمح اللعبة بالتتبّع الإعلاني إلا بإذنك. يمكنك تغيير قرارك من الإعدادات ثم الخصوصية والأمان ثم التتبّع. من دون إذن تطلب اللعبة إعلانات غير مخصّصة، كما تفعل على أندرويد. كان إصدار سابق يفحص تاريخ الميلاد على الجهاز ويحفظ فقط ما إذا كان عمرك ١٨ عامًا أو أكثر، ويعرض الإعلانات للبالغين فقط. تتجاهل الإصدارات الحالية تلك الإجابة."
+        ],
+        [
+          "تحليلات الاستخدام الاختيارية",
+          "في الإصدارات التي تتضمن Google Analytics for Firebase، يكون جمع بيانات التحليلات معطّلًا إلى أن تختار تفعيله. يمكنك إيقافه من إعدادات اللعبة ومواصلة اللعب. قد تعالج Google معرّف نسخة التطبيق ومعلومات الجهاز واللغة والمنطقة التقريبية وأحداثًا مثل لعب المراحل واستخدام التلميحات والحصول على المكافآت والشراء. نستخدم التقارير لتحسين اللعبة. هذا الخيار مستقل عن إذن تتبّع الإعلانات. إيقافه يمنع الجمع اللاحق ولا يحذف التقارير السابقة. قد تتضمن التقارير مدة الجلسة ونتائج عرض الإعلانات ونشاط المتجر. عند إيقاف التحليلات يُعاد أيضًا ضبط معرّف التحليلات المحلي."
+        ],
+        [
+          "المشتريات على أجهزة Apple",
+          "تتولى Apple الدفع عند توفر الشراء. تتحقق اللعبة من العمليات الموقّعة وتحفظ معرّفاتها لتجنّب إضافة التلميحات مرتين، وتتحقق من شرائك إزالة الإعلانات الدائمة. لا تصلنا بيانات بطاقتك. يمكنك استعادة إزالة الإعلانات من المتجر. التلميحات المستهلكة لا تُستعاد. تتولى Apple سجلات الدفع وطلبات استرداد الأموال."
+        ],
+        [
+          "طلبات الخصوصية والموقع",
+          "يستضيف GitHub Pages الموقع ويسجّل عناوين الإنترنت لأغراض الأمان. لا تستخدم هذه الصفحات برمجيات للإعلانات أو التحليلات. للاستفسار عن الخصوصية أو الحذف أو بيانات الأطفال، تواصل مع Hamdan Studios عبر رابط الدعم العام أدناه. اسمك ومنشوراتك على GitHub علنية، فلا تذكر بيانات شخصية. لمعرفة مدد الاحتفاظ بالبيانات وكيفية طلب الوصول إليها أو حذفها لدى مقدّمي الخدمات، راجع سياساتهم أدناه."
+        ]
+      ]
+    },
+    "ja": {
+      "language": "日本語",
+      "title": "プライバシーポリシー",
+      "updated": "2026年12月29日更新",
+      "contact": "GitHub の公開サポート",
+      "sections": [
+        [
+          "ゲームと端末",
+          "Purl は Hamdan Studios のアカウントなしでオフラインでも遊べます。ゲーム内の名前、進行状況、ヒント、設定は端末に保存されます。ヒントと広告の利用回数も最長28日間端末に保存されます。進行状況をリセットしてもヒントの残数は変わりません。アプリのデータを削除すると端末の保存データは消えますが、バックアップや同期済みのコピーが残る場合があります。"
+        ],
+        [
+          "クラウド保存とスコア",
+          "対応端末では起動時に Apple Game Center または Google Play ゲームへのサインインを試みます。ゲームの設定で無効にできます。購入したヒントの数や取引IDを含む進行状況が iCloud または Google を通じて同期される場合があります。スコアや実績がプレイヤー名とともに公開されることがあります。公開範囲の変更や削除は Apple または Google のアカウントで行えます。同期を停止しても以前のコピーは消えません。"
+        ],
+        [
+          "広告",
+          "初めてクリアした後、Purl は Unity LevelPlay、Unity Ads、ironSource を通じて広告をリクエストすることがあります。これらのサービスはIPアドレス、おおよその位置、端末IDや広告ID、言語、利用状況、広告の表示やタップ、購入履歴、診断情報を処理する場合があります。広告の配信、効果測定、不正防止のため、関連会社や提携先と情報を共有する場合があります。報酬動画の視聴は任意です。"
+        ],
+        [
+          "選択できる設定とお子様の情報",
+          "Purl は幅広い年齢層を対象としたゲームです。現在のバージョンでは年齢を尋ねません。iPhone と iPad では、許可した場合に限り広告のトラッキングを認めます。「設定」→「プライバシーとセキュリティ」→「トラッキング」で変更できます。許可がない場合は Android と同様に、パーソナライズされていない広告をリクエストします。旧版では生年月日を端末内で確認し、18歳以上かどうかだけを保存して成人にのみ広告を表示していました。現在のバージョンは以前の回答を使用しません。"
+        ],
+        [
+          "任意の利用状況分析",
+          "Google Analytics for Firebase を搭載したバージョンでは、同意するまで分析用データの収集は無効です。ゲームの設定でいつでも無効にでき、引き続き遊べます。Google はアプリインスタンスID、端末や言語の情報、おおよその地域、ステージのプレイ、ヒント、報酬、購入などのイベントを処理する場合があります。レポートはゲームの改善に使用します。この設定は広告のトラッキングとは別です。無効にすると今後の収集は止まりますが、以前のレポートは削除されません。レポートにはプレイ時間、広告の表示結果、ショップでの操作も含まれることがあります。分析を無効にすると端末の分析用IDもリセットされます。"
+        ],
+        [
+          "Apple 製デバイスでの購入",
+          "アプリ内購入に対応している場合、決済は Apple が処理します。Purl は署名済みの取引を検証し、ヒントの二重付与を防ぐために取引IDを保存します。また、広告の永久非表示を購入したか確認します。当スタジオはカード情報を受け取りません。広告の非表示はショップで復元できます。使用済みのヒントは復元できません。支払い記録と返金申請は Apple が扱います。"
+        ],
+        [
+          "プライバシーに関するお問い合わせと本サイト",
+          "本サイトをホストする GitHub Pages はセキュリティのためにIPアドレスを記録します。これらのページには広告や分析のスクリプトはありません。プライバシー、削除、お子様のデータについては、下の公開サポートから Hamdan Studios にお問い合わせください。GitHub のユーザー名と投稿は公開されます。個人情報は書き込まないでください。各社の保存期間や開示・削除の請求方法は下記のポリシーをご覧ください。"
+        ]
+      ]
+    },
+    "de": {
+      "language": "Deutsch",
+      "title": "Datenschutzerklärung",
+      "updated": "Aktualisiert am 29. Dezember 2026",
+      "contact": "Öffentlicher Support auf GitHub",
+      "sections": [
+        [
+          "Dein Spiel und dein Gerät",
+          "Du kannst Purl offline und ohne Konto bei Hamdan Studios spielen. Dein Gerät speichert deinen Spielnamen, deinen Fortschritt, Hinweise und Einstellungen. Es zählt auch bis zu 28 Tage lang, wie oft du Hinweise und Werbung nutzt. Beim Zurücksetzen des Fortschritts bleiben deine Hinweise erhalten. Wenn du die App-Daten löschst, werden lokale Spielstände entfernt. Sicherungskopien und synchronisierte Daten können erhalten bleiben."
+        ],
+        [
+          "Cloud-Spielstände und Ergebnisse",
+          "Wenn verfügbar, versucht Purl beim Start, dich bei Apple Game Center oder Google Play Spiele anzumelden. Du kannst das in den Spieleinstellungen ausschalten. Dein Fortschritt einschließlich gekaufter Hinweise und zugehöriger Transaktionsnummern kann über iCloud oder Google synchronisiert werden. Ergebnisse und Erfolge können mit deinem Spielernamen sichtbar sein. Sichtbarkeit und Löschung verwaltest du in deinem Apple- oder Google-Konto. Das Abschalten der Synchronisierung löscht keine früheren Kopien."
+        ],
+        [
+          "Werbung",
+          "Nach deinem ersten Sieg kann Purl Werbung über Unity LevelPlay, Unity Ads und ironSource anfordern. Diese Dienste können IP-Adresse, ungefähren Standort, Geräte- oder Werbekennungen, Sprache, Nutzung, Werbeaufrufe und Klicks, Kaufverlauf und Diagnosedaten verarbeiten. Zur Auslieferung und Auswertung von Werbung und zur Betrugsprävention können sie diese Daten an verbundene Unternehmen und Partner weitergeben. Bonusvideos sind freiwillig."
+        ],
+        [
+          "Deine Wahl und der Schutz von Kindern",
+          "Purl richtet sich an ein allgemeines Publikum. Aktuelle Versionen fragen nicht nach deinem Alter. Auf iPhone und iPad erlaubt Purl Werbetracking nur mit deiner Zustimmung. Du kannst sie unter „Einstellungen“ → „Datenschutz & Sicherheit“ → „Tracking“ ändern. Ohne Erlaubnis fordert Purl wie auf Android nicht personalisierte Werbung an. Eine ältere Version prüfte dein Geburtsdatum lokal, speicherte nur, ob du mindestens 18 Jahre alt warst, und zeigte Werbung nur Erwachsenen. Aktuelle Versionen ignorieren diese Angabe."
+        ],
+        [
+          "Freiwillige Nutzungsanalyse",
+          "In Versionen mit Google Analytics for Firebase ist die Datenerhebung zunächst deaktiviert. Sie beginnt erst, wenn du zustimmst. Du kannst sie in den Spieleinstellungen ausschalten und weiterspielen. Google kann eine App-Instanz-ID, Geräte- und Sprachdaten, deine ungefähre Region sowie Ereignisse wie gespielte Level, Hinweise, Belohnungen und Käufe verarbeiten. Mit den Berichten verbessern wir Purl. Diese Wahl ist unabhängig vom Werbetracking. Das Ausschalten beendet die weitere Erfassung, löscht aber keine früheren Berichte. Berichte können auch Sitzungsdauer, Ergebnisse von Werbeeinblendungen und Shop-Aktivitäten enthalten. Beim Ausschalten wird auch die lokale Analysekennung zurückgesetzt."
+        ],
+        [
+          "Käufe auf Apple-Geräten",
+          "Bei verfügbaren In-App-Käufen wickelt Apple die Zahlungen ab. Purl prüft signierte Transaktionen, speichert ihre Kennungen, um Hinweise nicht doppelt gutzuschreiben, und prüft, ob du die dauerhafte Entfernung von Werbung gekauft hast. Wir erhalten keine Kartendaten. Die Werbeentfernung kannst du im Shop wiederherstellen, verbrauchte Hinweise hingegen nicht. Apple verwaltet Zahlungsbelege und Erstattungsanfragen."
+        ],
+        [
+          "Datenschutzanfragen und diese Website",
+          "GitHub Pages hostet diese Website und protokolliert IP-Adressen aus Sicherheitsgründen. Diese Seiten enthalten keine Werbe- oder Analyseskripte. Bei Fragen zum Datenschutz, zur Löschung oder zu Daten von Kindern erreichst du Hamdan Studios über den öffentlichen Support unten. Dein GitHub-Name und deine Beiträge sind öffentlich. Teile dort keine persönlichen Daten. Die folgenden Datenschutzrichtlinien erklären die Speicherfristen der Anbieter und wie du Auskunft oder Löschung beantragen kannst."
+        ]
+      ]
+    },
+    "ko": {
+      "language": "한국어",
+      "title": "개인정보 처리방침",
+      "updated": "2026년 12월 29일 업데이트",
+      "contact": "GitHub 공개 지원",
+      "sections": [
+        [
+          "게임과 기기",
+          "Purl은 Hamdan Studios 계정 없이 오프라인으로 플레이할 수 있습니다. 게임 이름, 진행 상황, 힌트, 설정은 기기에 저장됩니다. 힌트 및 광고 이용 횟수도 최대 28일 동안 기기에 보관됩니다. 진행 상황을 초기화해도 힌트 잔액은 유지됩니다. 앱 데이터를 삭제하면 기기의 저장 데이터는 지워지지만 백업이나 동기화된 사본은 남을 수 있습니다."
+        ],
+        [
+          "클라우드 저장과 점수",
+          "해당 서비스를 이용할 수 있는 경우 Purl은 실행 시 Apple Game Center 또는 Google Play 게임즈에 로그인을 시도합니다. 게임 설정에서 이 기능을 끌 수 있습니다. 구매한 힌트 수량과 거래 ID를 포함한 진행 상황은 iCloud 또는 Google을 통해 동기화될 수 있습니다. 점수와 업적이 플레이어 이름과 함께 공개될 수 있습니다. 공개 범위와 삭제는 Apple 또는 Google 계정에서 관리하세요. 동기화를 꺼도 기존 사본은 삭제되지 않습니다."
+        ],
+        [
+          "광고",
+          "첫 승리 후 Purl은 Unity LevelPlay, Unity Ads, ironSource를 통해 광고를 요청할 수 있습니다. 이 서비스들은 IP 주소, 대략적인 위치, 기기 또는 광고 식별자, 언어, 사용 기록, 광고 조회와 클릭, 구매 내역 및 진단 정보를 처리할 수 있습니다. 광고 제공과 효과 측정 및 부정행위 방지를 위해 계열사와 파트너에게 정보를 공유할 수 있습니다. 보상 영상 시청은 선택 사항입니다."
+        ],
+        [
+          "사용자 선택과 아동 개인정보",
+          "Purl은 일반 이용자를 위한 게임입니다. 현재 버전에서는 나이를 묻지 않습니다. iPhone과 iPad에서 광고 추적은 사용자가 허용한 경우에만 가능합니다. 설정 → 개인정보 보호 및 보안 → 추적에서 변경할 수 있습니다. 허용하지 않으면 Android와 마찬가지로 맞춤 설정되지 않은 광고를 요청합니다. 이전 버전에서는 기기에서 생년월일을 확인하고 만 18세 이상 여부만 저장하여 성인에게만 광고를 표시했습니다. 현재 버전은 이전 답변을 사용하지 않습니다."
+        ],
+        [
+          "선택적 사용 분석",
+          "Google Analytics for Firebase가 포함된 버전에서는 사용자가 동의하기 전까지 분석 데이터 수집이 꺼져 있습니다. 게임 설정에서 언제든지 끄고 계속 플레이할 수 있습니다. Google은 앱 인스턴스 ID, 기기 및 언어 정보, 대략적인 지역, 레벨 플레이, 힌트, 보상, 구매 등의 이벤트를 처리할 수 있습니다. 보고서는 Purl 개선에 사용됩니다. 이 설정은 광고 추적과 별개입니다. 끄면 이후 수집은 중단되지만 이전 보고서는 삭제되지 않습니다. 보고서에는 플레이 시간, 광고 표시 결과, 상점 이용 내역이 포함될 수 있습니다. 분석을 끄면 기기의 분석 식별자도 초기화됩니다."
+        ],
+        [
+          "Apple 기기에서 구매",
+          "앱 내 구매를 이용할 수 있는 경우 결제는 Apple이 처리합니다. Purl은 서명된 거래를 확인하고 힌트 중복 지급을 막기 위해 거래 ID를 저장하며 광고 영구 제거 구매 여부를 확인합니다. 당사는 카드 정보를 받지 않습니다. 광고 제거는 상점에서 복원할 수 있습니다. 사용한 힌트는 복원되지 않습니다. 결제 기록과 환불 요청은 Apple이 관리합니다."
+        ],
+        [
+          "개인정보 문의 및 웹사이트",
+          "GitHub Pages는 이 사이트를 호스팅하며 보안을 위해 IP 주소를 기록합니다. 이 페이지들은 광고 또는 분석 스크립트를 사용하지 않습니다. 개인정보, 삭제, 아동 정보 관련 문의는 아래 공개 지원 링크에서 Hamdan Studios에 남겨 주세요. GitHub 사용자 이름과 게시물은 공개되므로 개인정보를 올리지 마세요. 제공업체의 보관 기간 및 열람이나 삭제 요청 방법은 아래 각 처리방침을 확인하세요."
+        ]
+      ]
+    },
+    "fr": {
+      "language": "Français",
+      "title": "Politique de confidentialité",
+      "updated": "Mise à jour le 29 décembre 2026",
+      "contact": "Assistance publique sur GitHub",
+      "sections": [
+        [
+          "Votre jeu et votre appareil",
+          "Vous pouvez jouer à Purl hors ligne sans compte Hamdan Studios. Votre appareil conserve votre nom de joueur, votre progression, vos indices et vos réglages. Il garde aussi des compteurs liés aux indices et aux publicités pendant 28 jours au maximum. Réinitialiser votre progression conserve votre solde d’indices. Effacer les données de l’application supprime les sauvegardes locales, mais des copies de secours ou synchronisées peuvent subsister."
+        ],
+        [
+          "Sauvegardes en ligne et scores",
+          "Si le service est disponible, Purl tente de vous connecter à Apple Game Center ou Google Play Jeux au démarrage. Vous pouvez désactiver cette option dans les réglages du jeu. Votre progression, y compris les crédits d’indices achetés et les identifiants de transaction, peut être synchronisée via iCloud ou Google. Vos scores et succès peuvent apparaître avec votre nom de joueur. Gérez leur visibilité et leur suppression dans votre compte Apple ou Google. Arrêter la synchronisation ne supprime pas les copies existantes."
+        ],
+        [
+          "Publicité",
+          "Après votre première victoire, Purl peut demander des annonces via Unity LevelPlay, Unity Ads et ironSource. Ces services peuvent traiter votre adresse IP, votre localisation approximative, les identifiants de l’appareil ou publicitaires, la langue, l’utilisation, les annonces vues et les clics, l’historique des achats et les données de diagnostic. Ils peuvent partager ces informations avec leurs sociétés affiliées et partenaires pour diffuser et évaluer les annonces et prévenir la fraude. Les vidéos avec récompense sont facultatives."
+        ],
+        [
+          "Vos choix et la protection des enfants",
+          "Purl s’adresse au grand public. Les versions actuelles ne demandent pas votre âge. Sur iPhone et iPad, Purl n’autorise le suivi publicitaire qu’avec votre permission. Modifiez ce choix dans Réglages → Confidentialité et sécurité → Suivi. Sans autorisation, Purl demande des annonces non personnalisées, comme sur Android. Une ancienne version vérifiait la date de naissance sur l’appareil, conservait uniquement une indication précisant si vous aviez au moins 18 ans et réservait les annonces aux adultes. Les versions actuelles ignorent cette réponse."
+        ],
+        [
+          "Analyse facultative de l’utilisation",
+          "Dans les versions intégrant Google Analytics for Firebase, la collecte est désactivée jusqu’à votre consentement. Vous pouvez la désactiver dans les réglages du jeu et continuer à jouer. Google peut traiter un identifiant d’instance de l’application, des informations sur l’appareil et la langue, la région approximative ainsi que des événements liés aux niveaux, indices, récompenses et achats. Nous utilisons les rapports pour améliorer Purl. Ce choix est distinct du suivi publicitaire. La désactivation arrête la collecte future sans effacer les rapports antérieurs. Les rapports peuvent inclure la durée des sessions, les résultats des annonces et les actions dans la boutique. La désactivation réinitialise aussi l’identifiant local d’analyse."
+        ],
+        [
+          "Achats sur les appareils Apple",
+          "Lorsqu’un achat est proposé, Apple traite le paiement. Purl vérifie les transactions signées, conserve leurs identifiants pour éviter de créditer deux fois les indices et vérifie si vous avez acheté la suppression permanente des publicités. Nous ne recevons pas vos données de carte bancaire. Vous pouvez rétablir la suppression des publicités dans la boutique. Les indices utilisés ne sont pas récupérables. Apple gère les relevés de paiement et les demandes de remboursement."
+        ],
+        [
+          "Demandes de confidentialité et site web",
+          "GitHub Pages héberge ce site et enregistre les adresses IP pour des raisons de sécurité. Ces pages ne contiennent aucun script publicitaire ou d’analyse. Pour toute question concernant la confidentialité, la suppression ou les données des enfants, contactez Hamdan Studios via le lien d’assistance publique ci-dessous. Votre nom GitHub et vos publications sont publics. N’y incluez aucune donnée personnelle. Consultez les politiques ci-dessous pour connaître les durées de conservation et demander aux prestataires l’accès à vos données ou leur suppression."
+        ]
+      ]
+    },
+    "zh-Hant": {
+      "language": "繁體中文",
+      "title": "隱私權政策",
+      "updated": "更新日期為 2026 年 12 月 29 日",
+      "contact": "GitHub 公開支援",
+      "sections": [
+        [
+          "遊戲與裝置",
+          "您不需要 Hamdan Studios 帳號即可離線遊玩 Purl。裝置會儲存遊戲暱稱、進度、提示次數和設定，也會保留最長 28 天的提示及廣告使用次數紀錄。重設進度後，剩餘的提示次數仍會保留。刪除 App 資料會清除本機存檔，但備份或已同步的副本可能仍會保留。"
+        ],
+        [
+          "雲端存檔與分數",
+          "若相關服務可用，Purl 會在啟動時嘗試登入 Apple Game Center 或 Google Play 遊戲。您可以在遊戲設定中關閉這項功能。遊戲進度可能透過 iCloud 或 Google 同步，包括購買的提示次數及交易識別碼。其他玩家可能會看到您的玩家名稱、分數和成就。您可以透過 Apple 或 Google 帳號管理顯示範圍及刪除資料。關閉同步不會刪除先前的副本。"
+        ],
+        [
+          "廣告",
+          "首次過關後，Purl 可能會透過 Unity LevelPlay、Unity Ads 及 ironSource 請求廣告。這些服務可能處理 IP 位址、大致位置、裝置或廣告識別碼、語言、使用情形、廣告瀏覽和點擊紀錄、購買紀錄及診斷資訊。為了投放廣告、評估成效及防範詐欺，這些服務可能與關係企業及合作夥伴分享上述資訊。您可以自行決定是否觀看獎勵影片。"
+        ],
+        [
+          "您的選擇與兒童隱私",
+          "Purl 適合一般大眾。現行版本不會詢問您的年齡。在 iPhone 和 iPad 上，只有在您同意後才允許廣告追蹤。您可以在「設定」→「隱私權與安全性」→「追蹤」中變更選擇。未取得許可時，Purl 會像 Android 版一樣請求非個人化廣告。舊版曾在裝置上檢查出生日期，只儲存是否年滿 18 歲，並僅向成人顯示廣告。現行版本不使用先前的回答。"
+        ],
+        [
+          "自選的使用情形分析",
+          "在採用 Google Analytics for Firebase 的版本中，分析資料收集預設為關閉，僅在您同意後啟用。您可隨時在遊戲設定中關閉，並繼續遊玩。Google 可能處理應用程式執行個體識別碼、裝置和語言資訊、大致地區，以及遊玩關卡、使用提示、獲得獎勵和購買等事件。我們使用報表來改善 Purl。此選擇與廣告追蹤分開管理。關閉會停止日後的收集，但不會刪除先前的報表。報表也可能包含遊玩時間、廣告顯示結果與商店活動。關閉時也會重設裝置上的分析識別碼。"
+        ],
+        [
+          "Apple 裝置上的購買",
+          "若提供 App 內購買，付款由 Apple 處理。Purl 會驗證已簽署的交易，儲存交易識別碼以免重複發放提示，並確認您是否已購買永久移除廣告功能。我們不會收到您的信用卡資料。您可以在商店回復移除廣告功能，但已使用的提示無法回復。付款紀錄及退款申請由 Apple 處理。"
+        ],
+        [
+          "隱私權申請與本網站",
+          "本網站由 GitHub Pages 託管，該服務會基於安全目的記錄 IP 位址。這些頁面沒有廣告或分析指令碼。若有隱私權、資料刪除或兒童資料相關問題，請透過下方公開支援連結聯絡 Hamdan Studios。您的 GitHub 使用者名稱及貼文皆為公開，請勿提供個人資料。各服務供應商的資料保存期限與查閱或刪除申請方式，請參閱下方政策。"
+        ]
+      ]
+    },
+    "es": {
+      "language": "Español",
+      "title": "Política de privacidad",
+      "updated": "Actualizada el 29 de diciembre de 2026",
+      "contact": "Ayuda pública en GitHub",
+      "sections": [
+        [
+          "Tu partida y tu dispositivo",
+          "Puedes jugar a Purl sin conexión y sin una cuenta de Hamdan Studios. Tu dispositivo guarda tu nombre de jugador, progreso, pistas y ajustes. También conserva contadores de uso de pistas y anuncios durante un máximo de 28 días. Al reiniciar el progreso mantienes el saldo de pistas. Borrar los datos de la aplicación elimina las partidas locales, aunque pueden quedar copias de seguridad o sincronizadas."
+        ],
+        [
+          "Partidas en la nube y puntuaciones",
+          "Cuando el servicio está disponible, Purl intenta iniciar sesión en Game Center de Apple o Google Play Juegos al abrirse. Puedes desactivar esta función en los ajustes del juego. Tu progreso, incluidas las pistas compradas y sus identificadores de transacción, puede sincronizarse a través de iCloud o Google. Tus puntuaciones y logros pueden aparecer junto a tu nombre de jugador. Gestiona su visibilidad y eliminación desde tu cuenta de Apple o Google. Desactivar la sincronización no borra las copias anteriores."
+        ],
+        [
+          "Publicidad",
+          "Después de tu primera victoria, Purl puede solicitar anuncios a través de Unity LevelPlay, Unity Ads e ironSource. Estos servicios pueden tratar tu dirección IP, ubicación aproximada, identificadores del dispositivo o publicitarios, idioma, uso, visualizaciones y clics en anuncios, historial de compras y datos de diagnóstico. Pueden compartir estos datos con empresas afiliadas y socios para mostrar anuncios, medir sus resultados y prevenir el fraude. Ver vídeos a cambio de recompensas es opcional."
+        ],
+        [
+          "Tus opciones y la privacidad de los menores",
+          "Purl se dirige al público general. Las versiones actuales no preguntan tu edad. En iPhone y iPad, Purl solo permite el rastreo publicitario si lo autorizas. Puedes cambiarlo en Ajustes → Privacidad y seguridad → Rastreo. Sin permiso, Purl solicita anuncios no personalizados, igual que en Android. Una versión anterior comprobaba tu fecha de nacimiento en el dispositivo, guardaba solo si habías cumplido 18 años y mostraba anuncios únicamente a adultos. Las versiones actuales ignoran esa respuesta."
+        ],
+        [
+          "Análisis de uso opcional",
+          "En las versiones con Google Analytics for Firebase, la recogida de datos está desactivada hasta que das tu consentimiento. Puedes desactivarla en los ajustes del juego y seguir jugando. Google puede tratar un identificador de instancia de la aplicación, datos del dispositivo y del idioma, la región aproximada y eventos como niveles jugados, pistas, recompensas y compras. Usamos estos informes para mejorar Purl. Esta opción es independiente del rastreo publicitario. Desactivarla detiene la recogida futura sin borrar los informes anteriores. Los informes pueden incluir la duración de la sesión, los resultados de los anuncios y la actividad en la tienda. Al desactivar el análisis también se restablece el identificador local de análisis."
+        ],
+        [
+          "Compras en dispositivos Apple",
+          "Cuando se ofrecen compras, Apple procesa los pagos. Purl verifica las transacciones firmadas, guarda sus identificadores para no acreditar las pistas dos veces y comprueba si has comprado la eliminación permanente de anuncios. No recibimos los datos de tu tarjeta. Puedes restaurar la eliminación de anuncios desde la tienda. Las pistas gastadas no se recuperan. Apple gestiona los registros de pago y las solicitudes de reembolso."
+        ],
+        [
+          "Consultas de privacidad y este sitio",
+          "GitHub Pages aloja este sitio y registra las direcciones IP por seguridad. Estas páginas no contienen scripts publicitarios ni de análisis. Para consultas sobre privacidad, eliminación de datos o información de menores, contacta con Hamdan Studios a través del enlace de ayuda pública que aparece abajo. Tu nombre de GitHub y tus publicaciones son públicos. No incluyas datos personales. Consulta las políticas siguientes para conocer los plazos de conservación y solicitar acceso a tus datos o su eliminación a cada proveedor."
+        ]
+      ]
+    }
+  }
 }
