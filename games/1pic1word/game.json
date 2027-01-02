@@ -41,8 +41,8 @@
     [
       "How do I delete my account?",
       "كيف أحذف حسابي؟",
-      "In-app deletion is currently disabled during testing. For now, request deletion through the support link below without posting personal details. When enabled, the process is as follows. In cloud versions, we keep your account and synced game data until the account is deleted. Uninstalling the game does not delete them. In Settings, open My account or, for guests, Link account. Choose Delete account and confirm. Apple may ask you to sign in again. Deletion is complete only after the server confirms it. If the option is unavailable or fails, keep the app installed and use the support link below to request help privately. A completed deletion removes your profile, scores, progress and unspent coins, including purchases. Unlinked purchase records are kept to prevent duplicate credits. Store records and provider backups follow their own retention policies. Signing out keeps your account.",
-      "الحذف من داخل اللعبة معطّل حاليًا خلال الاختبار. لطلب الحذف الآن استخدم رابط الدعم أدناه دون نشر بياناتك الشخصية. عند تفعيل الخدمة، اتبع الخطوات التالية. في النسخ السحابية نحتفظ بالحساب والبيانات المتزامنة إلى أن يُحذف الحساب. إزالة التطبيق لا تحذفها. افتح «حسابي» في الإعدادات أو «ربط الحساب» للضيف، ثم اختر «حذف الحساب» وأكّد طلبك. قد تطلب Apple تسجيل الدخول مجددًا. لا يكتمل الحذف إلا بتأكيد الخادم. إذا تعذّر الحذف أو غاب الخيار، أبقِ التطبيق على جهازك واطلب متابعة خاصة عبر رابط الدعم أدناه. عند اكتمال الحذف يُزال ملفك ونتائجك وتقدّمك وكل العملات المتبقية بما فيها المشتراة. نحتفظ بسجلات الشراء بعد فصلها عن الحساب لمنع تكرار إضافة الرصيد. تخضع سجلات المتاجر والنسخ الاحتياطية لدى المزوّدين لسياساتهم. تسجيل الخروج يُبقي حسابك محفوظًا."
+      "In cloud versions, we keep your account and synced game data until the account is deleted. Uninstalling the game does not delete them. In Settings, open My account or, for guests, Link account. Choose Delete account and confirm. Apple may ask you to sign in again. Deletion is complete only after the server confirms it. If the option is unavailable or fails, keep the app installed and use the support link below to request help privately. A completed deletion removes your profile, scores, progress and unspent coins, including purchases. Unlinked purchase records are kept to prevent duplicate credits. Store records and provider backups follow their own retention policies. Signing out keeps your account.",
+      "في النسخ السحابية نحتفظ بالحساب والبيانات المتزامنة إلى أن يُحذف الحساب. إزالة التطبيق لا تحذفها. افتح «حسابي» في الإعدادات أو «ربط الحساب» للضيف، ثم اختر «حذف الحساب» وأكّد طلبك. قد تطلب Apple تسجيل الدخول مجددًا. لا يكتمل الحذف إلا بتأكيد الخادم. إذا تعذّر الحذف أو غاب الخيار، أبقِ التطبيق على جهازك واطلب متابعة خاصة عبر رابط الدعم أدناه. عند اكتمال الحذف يُزال ملفك ونتائجك وتقدّمك وكل العملات المتبقية بما فيها المشتراة. نحتفظ بسجلات الشراء بعد فصلها عن الحساب لمنع تكرار إضافة الرصيد. تخضع سجلات المتاجر والنسخ الاحتياطية لدى المزوّدين لسياساتهم. تسجيل الخروج يُبقي حسابك محفوظًا."
     ]
   ],
   "links": {
@@ -94,7 +94,7 @@
         ],
         [
           "Account deletion",
-          "In-app deletion is currently disabled during testing. For now, request deletion through the support link below without posting personal details. When enabled, the process is as follows. In cloud versions, we keep your account and synced game data until the account is deleted. Uninstalling the game does not delete them. In Settings, open My account or, for guests, Link account. Choose Delete account and confirm. Apple may ask you to sign in again. Deletion is complete only after the server confirms it. If the option is unavailable or fails, keep the app installed and use the support link below to request help privately. A completed deletion removes your profile, scores, progress and unspent coins, including purchases. Unlinked purchase records are kept to prevent duplicate credits. Store records and provider backups follow their own retention policies. Signing out keeps your account."
+          "In cloud versions, we keep your account and synced game data until the account is deleted. Uninstalling the game does not delete them. In Settings, open My account or, for guests, Link account. Choose Delete account and confirm. Apple may ask you to sign in again. Deletion is complete only after the server confirms it. If the option is unavailable or fails, keep the app installed and use the support link below to request help privately. A completed deletion removes your profile, scores, progress and unspent coins, including purchases. Unlinked purchase records are kept to prevent duplicate credits. Store records and provider backups follow their own retention policies. Signing out keeps your account."
         ],
         [
           "Website and audience",
@@ -146,7 +146,7 @@
         ],
         [
           "حذف الحساب",
-          "الحذف من داخل اللعبة معطّل حاليًا خلال الاختبار. لطلب الحذف الآن استخدم رابط الدعم أدناه دون نشر بياناتك الشخصية. عند تفعيل الخدمة، اتبع الخطوات التالية. في النسخ السحابية نحتفظ بالحساب والبيانات المتزامنة إلى أن يُحذف الحساب. إزالة التطبيق لا تحذفها. افتح «حسابي» في الإعدادات أو «ربط الحساب» للضيف، ثم اختر «حذف الحساب» وأكّد طلبك. قد تطلب Apple تسجيل الدخول مجددًا. لا يكتمل الحذف إلا بتأكيد الخادم. إذا تعذّر الحذف أو غاب الخيار، أبقِ التطبيق على جهازك واطلب متابعة خاصة عبر رابط الدعم أدناه. عند اكتمال الحذف يُزال ملفك ونتائجك وتقدّمك وكل العملات المتبقية بما فيها المشتراة. نحتفظ بسجلات الشراء بعد فصلها عن الحساب لمنع تكرار إضافة الرصيد. تخضع سجلات المتاجر والنسخ الاحتياطية لدى المزوّدين لسياساتهم. تسجيل الخروج يُبقي حسابك محفوظًا."
+          "في النسخ السحابية نحتفظ بالحساب والبيانات المتزامنة إلى أن يُحذف الحساب. إزالة التطبيق لا تحذفها. افتح «حسابي» في الإعدادات أو «ربط الحساب» للضيف، ثم اختر «حذف الحساب» وأكّد طلبك. قد تطلب Apple تسجيل الدخول مجددًا. لا يكتمل الحذف إلا بتأكيد الخادم. إذا تعذّر الحذف أو غاب الخيار، أبقِ التطبيق على جهازك واطلب متابعة خاصة عبر رابط الدعم أدناه. عند اكتمال الحذف يُزال ملفك ونتائجك وتقدّمك وكل العملات المتبقية بما فيها المشتراة. نحتفظ بسجلات الشراء بعد فصلها عن الحساب لمنع تكرار إضافة الرصيد. تخضع سجلات المتاجر والنسخ الاحتياطية لدى المزوّدين لسياساتهم. تسجيل الخروج يُبقي حسابك محفوظًا."
         ],
         [
           "الموقع والفئة المستهدفة",
@@ -198,7 +198,7 @@
         ],
         [
           "Kontolöschung",
-          "Die Löschung in der App ist im Test derzeit deaktiviert. Beantrage die Löschung über den Supportlink unten, ohne persönliche Angaben zu veröffentlichen. Nach der Aktivierung gilt Folgendes. Cloud-Daten bleiben bis zur Kontolöschung erhalten, auch nach einer Deinstallation. Öffne in den Einstellungen „Mein Konto“ oder als Gast „Konto verbinden“, wähle „Konto löschen“ und bestätige. Apple kann eine erneute Anmeldung verlangen. Erst die Serverbestätigung schließt die Löschung ab. Fehlt die Option oder tritt ein Fehler auf, behalte das Spiel und bitte unten um private Hilfe. Nach der Löschung entfallen Profil, Punkte, Fortschritt und alle übrigen Münzen einschließlich gekaufter Münzen. Kaufdaten bleiben zur Vermeidung von Doppelbuchungen ohne Kontoverknüpfung erhalten. Für Store-Daten und Sicherungskopien gelten die Regeln der Anbieter. Abmelden löscht das Konto nicht."
+          "Cloud-Daten bleiben bis zur Kontolöschung erhalten, auch nach einer Deinstallation. Öffne in den Einstellungen „Mein Konto“ oder als Gast „Konto verbinden“, wähle „Konto löschen“ und bestätige. Apple kann eine erneute Anmeldung verlangen. Erst die Serverbestätigung schließt die Löschung ab. Fehlt die Option oder tritt ein Fehler auf, behalte das Spiel und bitte unten um private Hilfe. Nach der Löschung entfallen Profil, Punkte, Fortschritt und alle übrigen Münzen einschließlich gekaufter Münzen. Kaufdaten bleiben zur Vermeidung von Doppelbuchungen ohne Kontoverknüpfung erhalten. Für Store-Daten und Sicherungskopien gelten die Regeln der Anbieter. Abmelden löscht das Konto nicht."
         ],
         [
           "Website und Zielgruppe",
@@ -250,7 +250,7 @@
         ],
         [
           "Suppression du compte",
-          "La suppression dans le jeu est désactivée pendant les tests. Demande la suppression via le lien d’assistance sans publier de données personnelles. Une fois la fonction activée, suis les étapes ci-dessous. Nous conservons le compte et les données synchronisées jusqu’à la suppression du compte, même si tu désinstalles le jeu. Dans les réglages, ouvre « Mon compte » ou, pour un invité, « Lier le compte ». Choisis « Supprimer le compte » et confirme. Apple peut demander une nouvelle connexion. Attends la confirmation du serveur. En cas d’échec ou si l’option manque, garde le jeu et demande un suivi privé via le lien ci-dessous. La suppression confirmée efface profil, scores, progression et pièces restantes, même achetées. Les traces d’achat sont dissociées du compte pour éviter les doublons. Les règles des prestataires régissent leurs sauvegardes et historiques. La déconnexion conserve le compte."
+          "Nous conservons le compte et les données synchronisées jusqu’à la suppression du compte, même si tu désinstalles le jeu. Dans les réglages, ouvre « Mon compte » ou, pour un invité, « Lier le compte ». Choisis « Supprimer le compte » et confirme. Apple peut demander une nouvelle connexion. Attends la confirmation du serveur. En cas d’échec ou si l’option manque, garde le jeu et demande un suivi privé via le lien ci-dessous. La suppression confirmée efface profil, scores, progression et pièces restantes, même achetées. Les traces d’achat sont dissociées du compte pour éviter les doublons. Les règles des prestataires régissent leurs sauvegardes et historiques. La déconnexion conserve le compte."
         ],
         [
           "Site et public visé",
@@ -302,7 +302,7 @@
         ],
         [
           "Eliminar la cuenta",
-          "La eliminación desde la aplicación está desactivada durante las pruebas. Solicita la eliminación en el enlace de soporte sin publicar datos personales. Cuando se habilite la opción, sigue estos pasos. Guardamos la cuenta y los datos sincronizados hasta que elimines la cuenta, incluso si desinstalas el juego. En Ajustes, abre «Mi cuenta» o, como invitado, «Vincular cuenta». Selecciona «Eliminar cuenta» y confirma. Apple puede pedirte que vuelvas a iniciar sesión. La eliminación termina cuando el servidor la confirma. Si falla o falta la opción, conserva el juego y solicita atención privada mediante el enlace inferior. Se eliminan el perfil, los puntos, el progreso y las monedas restantes, incluidas las compradas. Se conservan registros de compra sin vínculo con la cuenta para evitar duplicados. Las tiendas y los proveedores aplican sus normas a sus registros y copias. Cerrar sesión conserva la cuenta."
+          "Guardamos la cuenta y los datos sincronizados hasta que elimines la cuenta, incluso si desinstalas el juego. En Ajustes, abre «Mi cuenta» o, como invitado, «Vincular cuenta». Selecciona «Eliminar cuenta» y confirma. Apple puede pedirte que vuelvas a iniciar sesión. La eliminación termina cuando el servidor la confirma. Si falla o falta la opción, conserva el juego y solicita atención privada mediante el enlace inferior. Se eliminan el perfil, los puntos, el progreso y las monedas restantes, incluidas las compradas. Se conservan registros de compra sin vínculo con la cuenta para evitar duplicados. Las tiendas y los proveedores aplican sus normas a sus registros y copias. Cerrar sesión conserva la cuenta."
         ],
         [
           "Sitio y público",
@@ -354,7 +354,7 @@
         ],
         [
           "アカウントの削除",
-          "テスト中はアプリ内の削除機能を停止しています。個人情報を公開せず、下記のサポートから削除を依頼してください。 有効になった後の手順は次のとおりです。 クラウド版ではアカウントを削除するまで同期データを保持します。アプリを消しても削除されません。設定から「マイアカウント」、ゲストは「アカウント連携」を開き、「アカウントを削除」を選んで確定します。Apple の再認証が必要な場合があります。サーバーからの確認で削除が完了します。操作できない場合はアプリを残し、下記の窓口で個別対応を依頼してください。削除が完了するとプロフィール、スコア、進行状況、購入分を含む残りのコインが消えます。重複付与を防ぐため購入記録はアカウントから切り離して保持します。各社の記録やバックアップには各社の規定が適用されます。ログアウトだけでは削除されません。"
+          "クラウド版ではアカウントを削除するまで同期データを保持します。アプリを消しても削除されません。設定から「マイアカウント」、ゲストは「アカウント連携」を開き、「アカウントを削除」を選んで確定します。Apple の再認証が必要な場合があります。サーバーからの確認で削除が完了します。操作できない場合はアプリを残し、下記の窓口で個別対応を依頼してください。削除が完了するとプロフィール、スコア、進行状況、購入分を含む残りのコインが消えます。重複付与を防ぐため購入記録はアカウントから切り離して保持します。各社の記録やバックアップには各社の規定が適用されます。ログアウトだけでは削除されません。"
         ],
         [
           "サイトと対象年齢",
@@ -406,7 +406,7 @@
         ],
         [
           "계정 삭제",
-          "테스트 중에는 앱 내 삭제 기능이 비활성화됩니다. 개인정보를 게시하지 말고 아래 지원 링크로 삭제를 요청하세요. 기능이 활성화되면 다음 절차를 따르세요. 클라우드 계정과 동기화된 데이터는 계정 삭제 시까지 유지됩니다. 앱 삭제만으로는 지워지지 않습니다. 설정에서 ‘내 계정’을 열거나 게스트인 경우 ‘계정 연결’을 열고 ‘계정 삭제’를 선택한 뒤 확인하세요. Apple 재인증이 필요할 수 있습니다. 서버에서 확인해야 삭제가 완료됩니다. 옵션이 없거나 실패하면 앱을 유지하고 아래 링크에서 비공개 상담을 요청하세요. 삭제가 완료되면 프로필, 점수, 진행 상황과 구매분을 포함한 잔액이 사라집니다. 중복 지급 방지를 위해 구매 기록은 계정과 분리해 보관합니다. 스토어 기록과 백업에는 각 업체의 정책이 적용됩니다. 로그아웃해도 계정은 유지됩니다."
+          "클라우드 계정과 동기화된 데이터는 계정 삭제 시까지 유지됩니다. 앱 삭제만으로는 지워지지 않습니다. 설정에서 ‘내 계정’을 열거나 게스트인 경우 ‘계정 연결’을 열고 ‘계정 삭제’를 선택한 뒤 확인하세요. Apple 재인증이 필요할 수 있습니다. 서버에서 확인해야 삭제가 완료됩니다. 옵션이 없거나 실패하면 앱을 유지하고 아래 링크에서 비공개 상담을 요청하세요. 삭제가 완료되면 프로필, 점수, 진행 상황과 구매분을 포함한 잔액이 사라집니다. 중복 지급 방지를 위해 구매 기록은 계정과 분리해 보관합니다. 스토어 기록과 백업에는 각 업체의 정책이 적용됩니다. 로그아웃해도 계정은 유지됩니다."
         ],
         [
           "웹사이트 및 이용 대상",
@@ -458,7 +458,7 @@
         ],
         [
           "刪除帳號",
-          "測試期間暫停使用遊戲內刪除功能。目前請透過下方支援連結申請刪除，切勿公開個人資料。 功能啟用後，請按照下列步驟操作。 雲端帳號和同步資料會保留至帳號刪除為止，移除遊戲不會刪除帳號。在設定中開啟「我的帳號」，訪客請選「連結帳號」，再選「刪除帳號」並確認。Apple 可能要求重新驗證身分。收到伺服器確認才代表刪除完成。若無法操作，請保留遊戲並透過下方連結要求私下聯繫。完成後，個人資料、分數、進度及所有剩餘金幣（含購買的金幣）將永久刪除。為防重複發放，購買紀錄會與帳號解除連結後保留。商店紀錄和備份適用各服務商的保留政策。登出會保留帳號。"
+          "雲端帳號和同步資料會保留至帳號刪除為止，移除遊戲不會刪除帳號。在設定中開啟「我的帳號」，訪客請選「連結帳號」，再選「刪除帳號」並確認。Apple 可能要求重新驗證身分。收到伺服器確認才代表刪除完成。若無法操作，請保留遊戲並透過下方連結要求私下聯繫。完成後，個人資料、分數、進度及所有剩餘金幣（含購買的金幣）將永久刪除。為防重複發放，購買紀錄會與帳號解除連結後保留。商店紀錄和備份適用各服務商的保留政策。登出會保留帳號。"
         ],
         [
           "網站和適用對象",
