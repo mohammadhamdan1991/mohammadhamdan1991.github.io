@@ -84,6 +84,9 @@ article h2{{font-size:1.25rem}}
 </body></html>
 '''
         (target / files[lang]).write_text(html)
+        if slug == '1pic1word' and lang in ('en', 'ar'):
+            legacy = 'privacy-policy-ar.html' if ar else 'privacy-policy.html'
+            Path(legacy).write_text(html)
 
 
 for lang in ('en', 'ar'):

@@ -1,7 +1,7 @@
 {
   "name": "1Pic1word",
   "icon": "/icon.png",
-  "date": "2026-12-26",
+  "date": "2027-01-02",
   "tag": [
     "500 photos · 25 chapters",
     "٥٠٠ صورة · ٢٥ فصلاً"
@@ -29,50 +29,446 @@
     [
       "Where is my progress?",
       "أين تقدّمي؟",
-      "Progress stays on this device. Resetting progress or deleting the app can erase it.",
-      "تقدّمك محفوظ على جهازك. قد تفقده عند إعادة ضبط التقدّم أو حذف اللعبة."
+      "Local versions save progress on your device. In versions with account linking, link your account in Settings and let the game finish syncing. On a new device, sign in with the same account before playing.",
+      "في النسخ المحلية يُحفظ التقدّم على جهازك. إذا كان ربط الحساب متاحًا، فاربط حسابك من الإعدادات وانتظر اكتمال المزامنة. على جهاز جديد سجّل الدخول بالحساب نفسه قبل اللعب."
+    ],
+    [
+      "A coin purchase is pending",
+      "شراء العملات معلّق",
+      "Keep the game installed. Stay signed in to the same account, reconnect and refresh prices. Do not repeat the purchase. Restore Purchases is for permanent ad removal.",
+      "أبقِ اللعبة على جهازك وابقَ مسجّل الدخول بالحساب نفسه، ثم أعد الاتصال وحدّث الأسعار. لا تكرّر الشراء. استعادة المشتريات مخصّصة لإزالة الإعلانات الدائمة."
+    ],
+    [
+      "How do I delete my account?",
+      "كيف أحذف حسابي؟",
+      "In-app deletion is currently disabled during testing. For now, request deletion through the support link below without posting personal details. When enabled, the process is as follows. In cloud versions, we keep your account and synced game data until the account is deleted. Uninstalling the game does not delete them. In Settings, open My account or, for guests, Link account. Choose Delete account and confirm. Apple may ask you to sign in again. Deletion is complete only after the server confirms it. If the option is unavailable or fails, keep the app installed and use the support link below to request help privately. A completed deletion removes your profile, scores, progress and unspent coins, including purchases. Unlinked purchase records are kept to prevent duplicate credits. Store records and provider backups follow their own retention policies. Signing out keeps your account.",
+      "الحذف من داخل اللعبة معطّل حاليًا خلال الاختبار. لطلب الحذف الآن استخدم رابط الدعم أدناه دون نشر بياناتك الشخصية. عند تفعيل الخدمة، اتبع الخطوات التالية. في النسخ السحابية نحتفظ بالحساب والبيانات المتزامنة إلى أن يُحذف الحساب. إزالة التطبيق لا تحذفها. افتح «حسابي» في الإعدادات أو «ربط الحساب» للضيف، ثم اختر «حذف الحساب» وأكّد طلبك. قد تطلب Apple تسجيل الدخول مجددًا. لا يكتمل الحذف إلا بتأكيد الخادم. إذا تعذّر الحذف أو غاب الخيار، أبقِ التطبيق على جهازك واطلب متابعة خاصة عبر رابط الدعم أدناه. عند اكتمال الحذف يُزال ملفك ونتائجك وتقدّمك وكل العملات المتبقية بما فيها المشتراة. نحتفظ بسجلات الشراء بعد فصلها عن الحساب لمنع تكرار إضافة الرصيد. تخضع سجلات المتاجر والنسخ الاحتياطية لدى المزوّدين لسياساتهم. تسجيل الخروج يُبقي حسابك محفوظًا."
     ]
   ],
   "links": {
     "Unity": "https://unity.com/legal/game-player-and-app-user-privacy-policy",
-    "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+    "GitHub": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+    "Apple": "https://www.apple.com/legal/privacy/",
+    "Google": "https://policies.google.com/privacy",
+    "Supabase": "https://supabase.com/privacy",
+    "Wikimedia": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy"
   },
-  "privacy": [
-    [
-      "Your game data",
-      "بيانات اللعب",
-      "This version has no player accounts. Progress, settings and coins are stored locally. You can reset progress in Settings or remove local game data through your device. Device backups may retain copies.",
-      "هذا الإصدار لا يتطلب حساباً. يُحفظ التقدم والإعدادات والعملات على الجهاز. يمكنك إعادة ضبط التقدم من الإعدادات أو إزالة بيانات اللعبة من جهازك. قد تبقى نسخ ضمن النسخ الاحتياطية للجهاز."
-    ],
-    [
-      "Advertising",
-      "الإعلانات",
-      "The game shows ads through Unity LevelPlay and Unity Ads. To choose, deliver and measure ads and prevent fraud, Unity may process IP addresses, approximate location, advertising and device identifiers, device details, app and ad interactions, purchase history and diagnostics, and may share data with its affiliates and advertising partners.",
-      "تعرض اللعبة الإعلانات عبر Unity LevelPlay وUnity Ads. لاختيار الإعلانات وعرضها وقياسها ومنع الاحتيال، قد تعالج Unity عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلانات ومعلومات الجهاز والتفاعل مع اللعبة والإعلانات وسجل الشراء وبيانات التشخيص، وقد تشاركها مع شركاتها التابعة وشركائها في الإعلان."
-    ],
-    [
-      "Your choices",
-      "خياراتك",
-      "The game asks whether ads may be personalized for you. If you decline, you still see ads and we ask Unity not to personalize them. Change your answer in the game's Settings. You can also manage tracking on iOS or your advertising ID on Android. Unity's privacy policy describes how long it keeps data and how to request deletion.",
-      "تسألك اللعبة إن كنت تسمح بتخصيص الإعلانات لك. إذا رفضت فستظل ترى الإعلانات، وسنطلب من Unity عدم تخصيصها. يمكنك تغيير إجابتك من إعدادات اللعبة. يمكنك كذلك إدارة التتبع على أجهزة آبل أو معرّف الإعلان على أندرويد. توضّح سياسة خصوصية Unity مدة الاحتفاظ بالبيانات وطريقة طلب حذفها."
-    ],
-    [
-      "Website hosting",
-      "استضافة الموقع",
-      "GitHub Pages hosts this site and logs visitor IP addresses for security. The website uses no advertising scripts.",
-      "تستضيف GitHub Pages هذا الموقع وتسجّل عناوين الإنترنت لأغراض الأمان. لا يستخدم الموقع برمجيات إعلانية."
-    ],
-    [
-      "Children",
-      "الأطفال",
-      "The game is not directed to children under 13.",
-      "اللعبة غير موجّهة للأطفال دون ١٣ عاماً."
-    ],
-    [
-      "Support and data requests",
-      "الدعم وطلبات البيانات",
-      "Our public GitHub support page accepts questions about privacy and deletion. Posts and your GitHub username may remain visible until removed. Never post personal details. For data held by an advertising provider, use its privacy link below.",
-      "تستقبل صفحة الدعم العامة على GitHub أسئلة الخصوصية والحذف. قد تبقى رسائلك واسم مستخدم GitHub ظاهرين حتى إزالتها. لا تنشر بيانات شخصية. لطلبات تخصّ بيانات تحتفظ بها شركة إعلانات، استخدم رابط خصوصيتها أدناه."
-    ]
-  ]
+  "privacy": {
+    "en": {
+      "language": "English",
+      "title": "Privacy policy",
+      "updated": "2 January 2027",
+      "contact": "Public support on GitHub",
+      "sections": [
+        [
+          "Your version and device",
+          "Hamdan Studios offers 1Pic1word in versions with and without cloud accounts. In local versions, progress and coins stay on the device and can be lost if app data is removed. Backups may retain copies. Optional puzzle reminders run on the device and can be turned off in Settings."
+        ],
+        [
+          "Cloud accounts and progress",
+          "When you connect, the game creates a guest account on Supabase. It syncs progress, actions, scores and your coin balance. Your leaderboard name is generated. If you link Apple, Google or email, we may receive an account ID, name and email address. Settings stay on the device."
+        ],
+        [
+          "Images and offline play",
+          "The game fetches a list of photo links from Supabase and downloads photos from Wikimedia Commons. Each service receives your IP address and details of the file requested. No sign-in is required. Downloaded photos are cached on your device."
+        ],
+        [
+          "Video rewards",
+          "For reward videos, Unity LevelPlay receives a random session ID and a single-use ticket. Supabase records the ad event and uses the ticket to credit your wallet once."
+        ],
+        [
+          "Local activity counts",
+          "Shop and ad counts stay on your device for a rolling 28 days, even with analytics off. On iOS, granting tracking permission alone does not switch on personalized ads."
+        ],
+        [
+          "Advertising",
+          "Unity LevelPlay, ironSource Ads and Unity Ads may use IP addresses, approximate location, device and advertising IDs, app and ad activity, purchase history and diagnostics for ad delivery, measurement and fraud prevention. Unity may share this information with partners. Manage tracking in iOS Settings or ad personalization in the game on Android. Refusing tracking does not block play. Ads can still appear."
+        ],
+        [
+          "Optional analytics",
+          "When available, Google Analytics for Firebase is off until you opt in. It uses an app instance ID, device details, approximate location and events about play, hints, ads and shopping to improve the game. Switch it off in Settings to stop collection and reset local analytics. Earlier uploads remain subject to Google’s retention rules."
+        ],
+        [
+          "Purchases and sharing",
+          "In the iOS cloud version, Apple processes payments. Our server verifies signed coin purchases and stores the transaction fingerprint, product, coin amount, date and game account to prevent duplicate credits. On Android, Google Play handles purchases where offered. Local versions can store a transaction fingerprint on the device. If you share results, the destination’s privacy rules apply."
+        ],
+        [
+          "Account deletion",
+          "In-app deletion is currently disabled during testing. For now, request deletion through the support link below without posting personal details. When enabled, the process is as follows. In cloud versions, we keep your account and synced game data until the account is deleted. Uninstalling the game does not delete them. In Settings, open My account or, for guests, Link account. Choose Delete account and confirm. Apple may ask you to sign in again. Deletion is complete only after the server confirms it. If the option is unavailable or fails, keep the app installed and use the support link below to request help privately. A completed deletion removes your profile, scores, progress and unspent coins, including purchases. Unlinked purchase records are kept to prevent duplicate credits. Store records and provider backups follow their own retention policies. Signing out keeps your account."
+        ],
+        [
+          "Website and audience",
+          "GitHub Pages logs IP addresses for security. This game is not directed to children under 13."
+        ],
+        [
+          "Privacy requests",
+          "For help, ask for a private follow-up through the public support page. Never post your email, account ID, receipts, passwords or codes. Posts and GitHub usernames are public. Contact the providers below for data they hold."
+        ]
+      ]
+    },
+    "ar": {
+      "language": "العربية",
+      "title": "سياسة الخصوصية",
+      "updated": "٢ يناير ٢٠٢٧",
+      "contact": "الدعم العام على GitHub",
+      "sections": [
+        [
+          "نسخة اللعبة وجهازك",
+          "توفّر Hamdan Studios لعبة 1Pic1word بنسخ تدعم الحسابات السحابية وأخرى محليّة. في النسخ المحليّة يُحفظ التقدّم والرصيد على الجهاز وقد تفقدهما عند مسح بيانات اللعبة. قد تبقى نسخ ضمن النسخ الاحتياطية. تعمل تذكيرات الألغاز الاختيارية على جهازك، ويمكنك إيقافها من الإعدادات."
+        ],
+        [
+          "الحسابات والتقدّم في النسخ السحابية",
+          "عند الاتصال تنشئ اللعبة حساب ضيف على Supabase وتزامن تقدّمك وحركات اللعب ونتائجك ورصيد العملات. يظهر في الترتيب اسم مستعار تولّده اللعبة. عند ربط الحساب عبر Apple أو Google أو البريد الإلكتروني قد نتلقّى معرّف الحساب والاسم والبريد الإلكتروني. تبقى الإعدادات على جهازك."
+        ],
+        [
+          "الصور واللعب دون اتصال",
+          "تجلب اللعبة قائمة بروابط الصور من Supabase وتنزّل الصور من ويكيميديا كومنز. تتلقّى كل خدمة عنوان IP لجهازك وتفاصيل الملف المطلوب. لا يلزم تسجيل الدخول. تُحفظ الصور المنزّلة مؤقتًا على جهازك."
+        ],
+        [
+          "مكافآت الفيديو",
+          "عند مشاهدة فيديو بمكافأة، تتلقّى Unity LevelPlay معرّف جلسة عشوائيًا ورمزًا لمرة واحدة. تسجّل Supabase حدث الإعلان وتستخدم الرمز لإضافة المكافأة إلى رصيدك مرة واحدة."
+        ],
+        [
+          "إحصاءات النشاط المحلية",
+          "تُحفظ أعداد زيارات المتجر ونشاط الإعلانات محليًا لآخر ٢٨ يومًا حتى عند إيقاف التحليلات. لا تكفي موافقة التتبّع في iOS وحدها لتخصيص الإعلانات."
+        ],
+        [
+          "الإعلانات",
+          "قد تستخدم Unity LevelPlay وironSource Ads وUnity Ads عنوان الإنترنت والموقع التقريبي ومعرّفات الجهاز والإعلان ونشاط اللعبة والإعلانات وسجل الشراء وبيانات التشخيص لعرض الإعلانات وقياس أدائها ومنع الاحتيال. وقد تشارك Unity البيانات مع شركائها. تحكّم بالتتبّع من إعدادات iOS أو بتخصيص الإعلانات من إعدادات اللعبة على أندرويد. الرفض لا يمنع اللعب وقد تستمر الإعلانات."
+        ],
+        [
+          "التحليلات الاختيارية",
+          "عند توفّر Google Analytics for Firebase تبقى الخدمة معطّلة إلى أن توافق. تستخدم معرّف نسخة التطبيق وتفاصيل الجهاز والموقع التقريبي وأحداث اللعب والتلميحات والإعلانات والتسوّق لتحسين اللعبة. أوقفها من الإعدادات لإيقاف الجمع ومسح بيانات التحليل المحلية. تخضع البيانات السابقة لسياسة الاحتفاظ لدى Google."
+        ],
+        [
+          "المشتريات والمشاركة",
+          "تتولّى Apple معالجة الدفع في نسخة آيفون وآيباد السحابية. يتحقق خادمنا من عملية شراء العملات الموقّعة ويحفظ بصمتها والمنتج وعدد العملات والتاريخ وحساب اللعبة لمنع تكرار الإضافة. على أندرويد يعالج Google Play المشتريات عند توفرها. قد تُحفظ بصمة العملية على الجهاز في النسخ المحلية. عند مشاركة نتيجة، تسري سياسة الجهة التي تختارها."
+        ],
+        [
+          "حذف الحساب",
+          "الحذف من داخل اللعبة معطّل حاليًا خلال الاختبار. لطلب الحذف الآن استخدم رابط الدعم أدناه دون نشر بياناتك الشخصية. عند تفعيل الخدمة، اتبع الخطوات التالية. في النسخ السحابية نحتفظ بالحساب والبيانات المتزامنة إلى أن يُحذف الحساب. إزالة التطبيق لا تحذفها. افتح «حسابي» في الإعدادات أو «ربط الحساب» للضيف، ثم اختر «حذف الحساب» وأكّد طلبك. قد تطلب Apple تسجيل الدخول مجددًا. لا يكتمل الحذف إلا بتأكيد الخادم. إذا تعذّر الحذف أو غاب الخيار، أبقِ التطبيق على جهازك واطلب متابعة خاصة عبر رابط الدعم أدناه. عند اكتمال الحذف يُزال ملفك ونتائجك وتقدّمك وكل العملات المتبقية بما فيها المشتراة. نحتفظ بسجلات الشراء بعد فصلها عن الحساب لمنع تكرار إضافة الرصيد. تخضع سجلات المتاجر والنسخ الاحتياطية لدى المزوّدين لسياساتهم. تسجيل الخروج يُبقي حسابك محفوظًا."
+        ],
+        [
+          "الموقع والفئة المستهدفة",
+          "تسجّل GitHub Pages عناوين الإنترنت لأغراض أمنية. اللعبة غير موجّهة لمن هم دون ١٣ عامًا."
+        ],
+        [
+          "طلبات الخصوصية",
+          "اطلب متابعة خاصة عبر صفحة الدعم العامة. لا تنشر بريدك أو معرّف حسابك أو إيصالاتك أو كلمات المرور أو رموز الدخول. المنشورات وأسماء المستخدمين على GitHub علنية. لطلبات البيانات التي يحتفظ بها المزوّدون، استخدم روابطهم أدناه."
+        ]
+      ]
+    },
+    "de": {
+      "language": "Deutsch",
+      "title": "Datenschutz",
+      "updated": "2. Januar 2027",
+      "contact": "Öffentlicher Support auf GitHub",
+      "sections": [
+        [
+          "Version und Gerät",
+          "Hamdan Studios bietet Versionen mit und ohne Cloud-Konto an. In lokalen Versionen verbleiben Fortschritt und Münzen auf dem Gerät. Beim Löschen der App-Daten können sie verloren gehen. Sicherungskopien können bestehen bleiben. Optionale Erinnerungen laufen auf dem Gerät und lassen sich in den Einstellungen ausschalten."
+        ],
+        [
+          "Cloud-Konten und Fortschritt",
+          "Bei einer Verbindung erstellt das Spiel ein Gastkonto bei Supabase und synchronisiert Fortschritt, Spielzüge, Punkte und Münzstand. Für die Rangliste wird ein Name erzeugt. Bei einer Verknüpfung über Apple, Google oder E-Mail können wir Konto-ID, Namen und E-Mail-Adresse erhalten. Einstellungen bleiben auf dem Gerät."
+        ],
+        [
+          "Fotos und Offline-Spiel",
+          "Das Spiel ruft eine Liste mit Fotolinks von Supabase ab und lädt die Fotos von Wikimedia Commons herunter. Beide Dienste erhalten deine IP-Adresse und Angaben zur jeweils angeforderten Datei. Eine Anmeldung ist nicht nötig. Die Fotos werden auf deinem Gerät zwischengespeichert."
+        ],
+        [
+          "Videobelohnungen",
+          "Für Belohnungsvideos erhält Unity LevelPlay eine zufällige Sitzungs-ID und ein einmaliges Ticket. Supabase speichert das Werbeereignis und schreibt die Belohnung anhand des Tickets einmal gut."
+        ],
+        [
+          "Lokale Statistik",
+          "Lokale Shop- und Werbezähler bleiben auch ohne Analyse für 28 Tage gespeichert. Die iOS-Trackingfreigabe allein aktiviert keine personalisierte Werbung."
+        ],
+        [
+          "Werbung",
+          "Unity LevelPlay, ironSource Ads und Unity Ads können IP-Adresse, ungefähren Standort, Geräte- und Werbe-IDs, App- und Werbeaktivitäten, Kaufverlauf und Diagnosedaten für Werbung, Messung und Betrugsschutz nutzen. Unity kann Daten mit Partnern teilen. Verwalte Tracking in iOS oder personalisierte Werbung unter Android im Spiel. Auch bei Ablehnung kannst du spielen und Werbung sehen."
+        ],
+        [
+          "Freiwillige Analyse",
+          "Sofern verfügbar, bleibt Google Analytics for Firebase bis zur Einwilligung aus. Zur Verbesserung des Spiels werden App-Instanz-ID, Geräteinformationen, ungefährer Standort sowie Spiel-, Hinweis-, Werbe- und Einkaufsereignisse verarbeitet. Deaktivieren in den Einstellungen stoppt die Erfassung und setzt lokale Analysedaten zurück. Für frühere Daten gelten Googles Aufbewahrungsregeln."
+        ],
+        [
+          "Käufe und Teilen",
+          "In der iOS-Cloudversion verarbeitet Apple Zahlungen. Unser Server prüft signierte Käufe und speichert den Transaktionsfingerabdruck, Produkt, Münzmenge, Datum und Spielkonto gegen Doppelbuchungen. Unter Android verarbeitet Google Play verfügbare Käufe. Lokale Versionen können den Fingerabdruck auf dem Gerät speichern. Beim Teilen gelten die Regeln des gewählten Dienstes."
+        ],
+        [
+          "Kontolöschung",
+          "Die Löschung in der App ist im Test derzeit deaktiviert. Beantrage die Löschung über den Supportlink unten, ohne persönliche Angaben zu veröffentlichen. Nach der Aktivierung gilt Folgendes. Cloud-Daten bleiben bis zur Kontolöschung erhalten, auch nach einer Deinstallation. Öffne in den Einstellungen „Mein Konto“ oder als Gast „Konto verbinden“, wähle „Konto löschen“ und bestätige. Apple kann eine erneute Anmeldung verlangen. Erst die Serverbestätigung schließt die Löschung ab. Fehlt die Option oder tritt ein Fehler auf, behalte das Spiel und bitte unten um private Hilfe. Nach der Löschung entfallen Profil, Punkte, Fortschritt und alle übrigen Münzen einschließlich gekaufter Münzen. Kaufdaten bleiben zur Vermeidung von Doppelbuchungen ohne Kontoverknüpfung erhalten. Für Store-Daten und Sicherungskopien gelten die Regeln der Anbieter. Abmelden löscht das Konto nicht."
+        ],
+        [
+          "Website und Zielgruppe",
+          "GitHub Pages protokolliert IP-Adressen zur Sicherheit. Das Spiel richtet sich nicht an Kinder unter 13 Jahren."
+        ],
+        [
+          "Datenschutzanfragen",
+          "Bitte auf der öffentlichen Supportseite um privaten Kontakt. Beiträge und GitHub-Namen sind öffentlich. Veröffentliche keine persönlichen Daten, Belege oder Zugangscodes. Für Daten der Anbieter nutze die Links unten."
+        ]
+      ]
+    },
+    "fr": {
+      "language": "Français",
+      "title": "Politique de confidentialité",
+      "updated": "2 janvier 2027",
+      "contact": "Assistance publique sur GitHub",
+      "sections": [
+        [
+          "Version et appareil",
+          "Hamdan Studios propose des versions avec ou sans compte en ligne. Dans les versions locales, la progression et les pièces restent sur l’appareil et peuvent disparaître si tu effaces les données. Des sauvegardes peuvent subsister. Les rappels facultatifs sont gérés sur l’appareil et se désactivent dans les réglages."
+        ],
+        [
+          "Comptes en ligne et progression",
+          "À la connexion, le jeu crée un compte invité sur Supabase et synchronise ta progression, tes actions, tes scores et ton solde de pièces. Le jeu génère un pseudo pour le classement. Si tu lies le compte via Apple, Google ou ton adresse e-mail, nous pouvons recevoir un identifiant, un nom et une adresse e-mail. Les réglages restent sur ton appareil."
+        ],
+        [
+          "Photos et jeu hors ligne",
+          "Le jeu récupère une liste de liens auprès de Supabase et télécharge les photos depuis Wikimedia Commons. Chaque service reçoit ton adresse IP et des informations sur le fichier demandé. Tu n’as pas besoin de te connecter à un compte. Les photos sont mises en cache sur ton appareil."
+        ],
+        [
+          "Récompenses vidéo",
+          "Pour les vidéos avec récompense, Unity LevelPlay reçoit un identifiant de session aléatoire et un ticket à usage unique. Supabase enregistre l’événement publicitaire et utilise le ticket pour créditer la récompense une seule fois."
+        ],
+        [
+          "Statistiques locales",
+          "Les compteurs de la boutique et des annonces restent sur l’appareil pendant 28 jours, même sans analyse. Sur iOS, autoriser le suivi ne suffit pas à activer les annonces personnalisées."
+        ],
+        [
+          "Publicité",
+          "Unity LevelPlay, ironSource Ads et Unity Ads peuvent utiliser adresse IP, position approximative, identifiants publicitaires et d’appareil, interactions, historique d’achat et diagnostics pour diffuser et mesurer les annonces et lutter contre la fraude. Unity peut partager ces données avec ses partenaires. Gère le suivi sous iOS ou la personnalisation dans le jeu sous Android. Refuser permet toujours de jouer et des annonces restent possibles."
+        ],
+        [
+          "Analyse facultative",
+          "Si disponible, Google Analytics for Firebase reste désactivé sans ton accord. Pour améliorer le jeu, le service traite l’identifiant d’instance, les détails de l’appareil, la position approximative et les événements de jeu, d’indices, de publicité et d’achat. Le désactiver dans les réglages arrête la collecte et réinitialise les données locales d’analyse. Les envois précédents suivent les règles de conservation de Google."
+        ],
+        [
+          "Achats et partage",
+          "Sur iOS avec synchronisation, Apple traite le paiement. Pour éviter les doublons, notre serveur vérifie la transaction signée et conserve son empreinte, le produit, les pièces, la date et le compte. Sur Android, Google Play gère les achats proposés. Une version locale peut garder l’empreinte sur l’appareil. Le partage est soumis aux règles du service choisi."
+        ],
+        [
+          "Suppression du compte",
+          "La suppression dans le jeu est désactivée pendant les tests. Demande la suppression via le lien d’assistance sans publier de données personnelles. Une fois la fonction activée, suis les étapes ci-dessous. Nous conservons le compte et les données synchronisées jusqu’à la suppression du compte, même si tu désinstalles le jeu. Dans les réglages, ouvre « Mon compte » ou, pour un invité, « Lier le compte ». Choisis « Supprimer le compte » et confirme. Apple peut demander une nouvelle connexion. Attends la confirmation du serveur. En cas d’échec ou si l’option manque, garde le jeu et demande un suivi privé via le lien ci-dessous. La suppression confirmée efface profil, scores, progression et pièces restantes, même achetées. Les traces d’achat sont dissociées du compte pour éviter les doublons. Les règles des prestataires régissent leurs sauvegardes et historiques. La déconnexion conserve le compte."
+        ],
+        [
+          "Site et public visé",
+          "GitHub Pages journalise les adresses IP par sécurité. Le jeu ne vise pas les enfants de moins de 13 ans."
+        ],
+        [
+          "Demandes de confidentialité",
+          "Demande un suivi privé sur la page d’assistance publique. Les publications et noms GitHub sont publics. Ne publie ni données personnelles, ni reçus, ni codes. Pour les données des prestataires, utilise leurs liens ci-dessous."
+        ]
+      ]
+    },
+    "es": {
+      "language": "Español",
+      "title": "Política de privacidad",
+      "updated": "2 de enero de 2027",
+      "contact": "Soporte público en GitHub",
+      "sections": [
+        [
+          "Versión y dispositivo",
+          "Hamdan Studios ofrece versiones con y sin cuenta en la nube. En las versiones locales, el progreso y las monedas se guardan en el dispositivo y pueden perderse al borrar datos. Pueden quedar copias de seguridad. Los recordatorios opcionales se programan en el dispositivo y se desactivan en Ajustes."
+        ],
+        [
+          "Cuentas en la nube y progreso",
+          "Al conectarte, el juego crea una cuenta de invitado en Supabase y sincroniza tu progreso, jugadas, puntuaciones y saldo de monedas. El juego genera un alias para la clasificación. Al vincular Apple, Google o el correo electrónico, podemos recibir un identificador, un nombre y un correo electrónico. Los ajustes se guardan en el dispositivo."
+        ],
+        [
+          "Fotos y juego sin conexión",
+          "El juego obtiene una lista de enlaces de Supabase y descarga las fotos de Wikimedia Commons. Cada servicio recibe tu dirección IP y datos del archivo solicitado. No necesitas iniciar sesión. Las fotos se guardan en la caché de tu dispositivo."
+        ],
+        [
+          "Recompensas de vídeo",
+          "Para los vídeos con recompensa, Unity LevelPlay recibe un identificador de sesión aleatorio y un código de un solo uso. Supabase registra el evento publicitario y usa el código para abonar la recompensa una sola vez."
+        ],
+        [
+          "Estadísticas locales",
+          "Los contadores de tienda y anuncios se guardan en el dispositivo durante 28 días, incluso con el análisis desactivado. En iOS, permitir el rastreo por sí solo no activa la publicidad personalizada."
+        ],
+        [
+          "Publicidad",
+          "Unity LevelPlay, ironSource Ads y Unity Ads pueden usar la IP, la ubicación aproximada, identificadores de dispositivo y publicidad, actividad en la app y anuncios, historial de compras y diagnósticos para mostrar y medir anuncios y evitar fraudes. Unity puede compartir datos con sus socios. Gestiona el rastreo en iOS o la personalización en el juego en Android. Rechazar no impide jugar y puedes seguir viendo anuncios."
+        ],
+        [
+          "Análisis opcional",
+          "Si está disponible, Google Analytics for Firebase permanece desactivado hasta que aceptes. Usa un identificador de instancia, datos del dispositivo, ubicación aproximada y eventos de juego, pistas, anuncios y compras para mejorar la app. Desactívalo en Ajustes para detener la recopilación y restablecer los datos analíticos locales. Google aplica sus plazos de conservación a los envíos anteriores."
+        ],
+        [
+          "Compras y uso compartido",
+          "En iOS con sincronización, Apple procesa el pago. Para evitar duplicados, el servidor verifica la transacción firmada y guarda su huella, el producto, las monedas, la fecha y la cuenta. En Android, Google Play gestiona las compras disponibles. Las versiones locales pueden guardar la huella en el dispositivo. Al compartir se aplican las reglas del servicio elegido."
+        ],
+        [
+          "Eliminar la cuenta",
+          "La eliminación desde la aplicación está desactivada durante las pruebas. Solicita la eliminación en el enlace de soporte sin publicar datos personales. Cuando se habilite la opción, sigue estos pasos. Guardamos la cuenta y los datos sincronizados hasta que elimines la cuenta, incluso si desinstalas el juego. En Ajustes, abre «Mi cuenta» o, como invitado, «Vincular cuenta». Selecciona «Eliminar cuenta» y confirma. Apple puede pedirte que vuelvas a iniciar sesión. La eliminación termina cuando el servidor la confirma. Si falla o falta la opción, conserva el juego y solicita atención privada mediante el enlace inferior. Se eliminan el perfil, los puntos, el progreso y las monedas restantes, incluidas las compradas. Se conservan registros de compra sin vínculo con la cuenta para evitar duplicados. Las tiendas y los proveedores aplican sus normas a sus registros y copias. Cerrar sesión conserva la cuenta."
+        ],
+        [
+          "Sitio y público",
+          "GitHub Pages registra direcciones IP por seguridad. El juego no está dirigido a menores de 13 años."
+        ],
+        [
+          "Solicitudes de privacidad",
+          "Solicita seguimiento privado en el enlace de soporte público. Los mensajes y nombres de GitHub son públicos. No publiques datos personales, recibos ni códigos. Para los datos de los proveedores, utiliza sus enlaces."
+        ]
+      ]
+    },
+    "ja": {
+      "language": "日本語",
+      "title": "プライバシーポリシー",
+      "updated": "2027年1月2日",
+      "contact": "GitHub 公開サポート",
+      "sections": [
+        [
+          "バージョンと端末",
+          "Hamdan Studios はクラウドアカウント対応版とローカル版を提供します。ローカル版の進行状況とコインは端末に保存され、データを消去すると失われる場合があります。バックアップが残ることがあります。任意のリマインダーは端末で設定され、設定画面で解除できます。"
+        ],
+        [
+          "クラウドアカウントと進行状況",
+          "接続すると、ゲームは Supabase にゲストアカウントを作成し、進行状況、プレイ中の操作、スコア、コイン残高を同期します。ランキングには自動生成した名前を表示します。Apple、Google、メールで連携すると、アカウント ID、氏名、メールアドレスを受け取る場合があります。設定は端末に保存されます。"
+        ],
+        [
+          "写真とオフラインプレイ",
+          "ゲームはSupabaseから写真のリンク一覧を取得し、ウィキメディア・コモンズから写真をダウンロードします。各サービスにはIPアドレスとリクエストしたファイルの情報が送信されます。ログインは不要です。写真は端末に一時保存されます。"
+        ],
+        [
+          "動画報酬",
+          "報酬動画では Unity LevelPlay にランダムなセッション ID と使い切りのチケットを送信します。Supabase は広告イベントを記録し、チケットを使って報酬を一度だけ付与します。"
+        ],
+        [
+          "端末内の集計",
+          "分析を無効にしてもショップと広告の集計は端末に直近28日分保存されます。iOSでトラッキングを許可するだけでは広告は個人向けになりません。"
+        ],
+        [
+          "広告",
+          "Unity LevelPlay、ironSource Ads、Unity Ads は広告の配信、測定、不正防止に IP アドレス、おおよその位置、端末・広告 ID、アプリや広告の操作、購入履歴、診断情報を利用する場合があります。Unity は提携先とデータを共有する場合があります。iOS の設定でトラッキングを、Android のゲーム設定で広告の個別設定を管理できます。拒否してもプレイでき、広告が表示される場合があります。"
+        ],
+        [
+          "任意の分析",
+          "利用可能な場合、Google Analytics for Firebase は同意するまで無効です。ゲームの改善にアプリのインスタンス ID、端末情報、おおよその位置、プレイ、ヒント、広告、買い物のイベントを利用します。設定で無効にすると収集が停止し、端末の分析データがリセットされます。送信済みのデータには Google の保持規定が適用されます。"
+        ],
+        [
+          "購入と共有",
+          "iOS クラウド版の決済は Apple が処理します。サーバーは署名済みの取引を検証し、重複付与防止のため取引のハッシュ値、商品、コイン数、日付、ゲームアカウントを記録します。Android の購入には Google Play を使用します。ローカル版は端末にハッシュ値を保存する場合があります。結果の共有には共有先の規定が適用されます。"
+        ],
+        [
+          "アカウントの削除",
+          "テスト中はアプリ内の削除機能を停止しています。個人情報を公開せず、下記のサポートから削除を依頼してください。 有効になった後の手順は次のとおりです。 クラウド版ではアカウントを削除するまで同期データを保持します。アプリを消しても削除されません。設定から「マイアカウント」、ゲストは「アカウント連携」を開き、「アカウントを削除」を選んで確定します。Apple の再認証が必要な場合があります。サーバーからの確認で削除が完了します。操作できない場合はアプリを残し、下記の窓口で個別対応を依頼してください。削除が完了するとプロフィール、スコア、進行状況、購入分を含む残りのコインが消えます。重複付与を防ぐため購入記録はアカウントから切り離して保持します。各社の記録やバックアップには各社の規定が適用されます。ログアウトだけでは削除されません。"
+        ],
+        [
+          "サイトと対象年齢",
+          "GitHub Pages は安全のため IP アドレスを記録します。13 歳未満を対象としたゲームではありません。"
+        ],
+        [
+          "プライバシーに関するお問い合わせ",
+          "公開サポート窓口で個別対応を依頼してください。投稿と GitHub ユーザー名は公開されます。個人情報、領収書、認証コードを投稿しないでください。各社が持つ情報については下記のリンクをご覧ください。"
+        ]
+      ]
+    },
+    "ko": {
+      "language": "한국어",
+      "title": "개인정보 처리방침",
+      "updated": "2027년 1월 2일",
+      "contact": "GitHub 공개 지원",
+      "sections": [
+        [
+          "버전 및 기기",
+          "Hamdan Studios는 클라우드 계정 버전과 로컬 버전을 제공합니다. 로컬 버전의 진행 상황과 코인은 기기에 저장되며 데이터 삭제 시 사라질 수 있습니다. 백업이 남을 수 있습니다. 선택 사항인 퍼즐 알림은 기기에서 예약되며 설정에서 끌 수 있습니다."
+        ],
+        [
+          "클라우드 계정과 진행 상황",
+          "인터넷에 연결하면 게임이 Supabase에 게스트 계정을 만들고 진행 상황, 플레이 기록, 점수 및 코인 잔액을 동기화합니다. 순위표에는 자동으로 만든 별명이 표시됩니다. Apple, Google 또는 이메일로 계정을 연결하면 계정 ID, 이름 및 이메일 주소를 받을 수 있습니다. 설정은 기기에 저장됩니다."
+        ],
+        [
+          "사진과 오프라인 플레이",
+          "게임은 Supabase에서 사진 링크 목록을 가져오고 위키미디어 공용에서 사진을 다운로드합니다. 각 서비스는 사용자의 IP 주소와 요청한 파일 정보를 받습니다. 로그인은 필요하지 않습니다. 사진은 기기에 임시 저장됩니다."
+        ],
+        [
+          "동영상 보상",
+          "보상형 동영상의 경우 Unity LevelPlay에 임의의 세션 ID와 일회용 티켓을 보냅니다. Supabase는 광고 이벤트를 기록하고 티켓을 사용하여 보상을 한 번만 지급합니다."
+        ],
+        [
+          "기기 내 통계",
+          "분석을 꺼도 상점 및 광고 집계는 기기에 최근 28일간 저장됩니다. iOS에서 추적을 허용하는 것만으로는 맞춤 광고가 켜지지 않습니다."
+        ],
+        [
+          "광고",
+          "Unity LevelPlay, ironSource Ads, Unity Ads는 광고 제공, 측정 및 부정행위 방지를 위해 IP 주소, 대략적인 위치, 기기 및 광고 ID, 앱과 광고 활동, 구매 내역 및 진단 정보를 사용할 수 있습니다. Unity는 파트너와 데이터를 공유할 수 있습니다. iOS 설정에서 추적을, Android 게임 설정에서 광고 맞춤설정을 관리하세요. 거절해도 게임을 이용할 수 있고 광고는 표시될 수 있습니다."
+        ],
+        [
+          "선택적 분석",
+          "Google Analytics for Firebase가 제공되는 경우 동의 전에는 꺼져 있습니다. 게임 개선을 위해 앱 인스턴스 ID, 기기 정보, 대략적인 위치, 게임, 힌트, 광고 및 쇼핑 이벤트를 사용합니다. 설정에서 끄면 수집이 중지되고 기기의 분석 데이터가 초기화됩니다. 이미 전송한 데이터에는 Google의 보관 정책이 적용됩니다."
+        ],
+        [
+          "구매 및 공유",
+          "iOS 클라우드 버전은 Apple에서 결제를 처리합니다. 중복 지급 방지를 위해 서버는 서명된 거래를 확인하고 거래 해시, 상품, 코인 수, 날짜와 게임 계정을 기록합니다. Android 구매는 Google Play에서 처리합니다. 로컬 버전은 기기에 거래 해시를 저장할 수 있습니다. 결과를 공유할 때는 선택한 서비스의 정책이 적용됩니다."
+        ],
+        [
+          "계정 삭제",
+          "테스트 중에는 앱 내 삭제 기능이 비활성화됩니다. 개인정보를 게시하지 말고 아래 지원 링크로 삭제를 요청하세요. 기능이 활성화되면 다음 절차를 따르세요. 클라우드 계정과 동기화된 데이터는 계정 삭제 시까지 유지됩니다. 앱 삭제만으로는 지워지지 않습니다. 설정에서 ‘내 계정’을 열거나 게스트인 경우 ‘계정 연결’을 열고 ‘계정 삭제’를 선택한 뒤 확인하세요. Apple 재인증이 필요할 수 있습니다. 서버에서 확인해야 삭제가 완료됩니다. 옵션이 없거나 실패하면 앱을 유지하고 아래 링크에서 비공개 상담을 요청하세요. 삭제가 완료되면 프로필, 점수, 진행 상황과 구매분을 포함한 잔액이 사라집니다. 중복 지급 방지를 위해 구매 기록은 계정과 분리해 보관합니다. 스토어 기록과 백업에는 각 업체의 정책이 적용됩니다. 로그아웃해도 계정은 유지됩니다."
+        ],
+        [
+          "웹사이트 및 이용 대상",
+          "GitHub Pages는 보안을 위해 IP 주소를 기록합니다. 이 게임은 만 13세 미만 어린이를 대상으로 하지 않습니다."
+        ],
+        [
+          "개인정보 문의",
+          "공개 지원 페이지에서 비공개 상담을 요청하세요. 게시물과 GitHub 사용자 이름은 공개됩니다. 개인정보, 영수증, 인증 코드를 게시하지 마세요. 각 업체의 데이터는 아래 링크로 문의하세요."
+        ]
+      ]
+    },
+    "zh-Hant": {
+      "language": "繁體中文",
+      "title": "隱私權政策",
+      "updated": "2027 年 1 月 2 日",
+      "contact": "GitHub 公開支援",
+      "sections": [
+        [
+          "版本與裝置",
+          "Hamdan Studios 提供雲端帳號版與本機版。本機版的進度和金幣保存在裝置上，清除資料可能導致遺失。備份可能保留副本。選用的提醒由裝置排程，可在設定中關閉。"
+        ],
+        [
+          "雲端帳號與進度",
+          "連線時，遊戲會在 Supabase 建立訪客帳號，同步進度、遊戲操作、分數及金幣餘額。排行榜使用自動產生的暱稱。若透過 Apple、Google 或電子郵件連結帳號，我們可能收到帳號識別碼、姓名及電子郵件地址。設定保存在裝置上。"
+        ],
+        [
+          "照片和離線遊玩",
+          "遊戲會從 Supabase 取得照片連結清單，並從維基共享資源下載照片。這兩項服務各自會收到你的 IP 位址及所請求的檔案資訊。無須登入。下載的照片會暫存在你的裝置上。"
+        ],
+        [
+          "影片獎勵",
+          "觀看獎勵影片時，Unity LevelPlay 會收到隨機工作階段識別碼及一次性票證。Supabase 會記錄廣告事件，並使用票證確保每次獎勵只發放一次。"
+        ],
+        [
+          "本機統計",
+          "即使關閉分析，商店和廣告統計仍會在裝置上保留最近 28 天的紀錄。只允許 iOS 追蹤不會啟用個人化廣告。"
+        ],
+        [
+          "廣告",
+          "Unity LevelPlay、ironSource Ads 和 Unity Ads 可能使用 IP 位址、大略位置、裝置與廣告識別碼、應用程式和廣告互動、購買紀錄及診斷資訊來投放和衡量廣告、防止詐欺。Unity 可能與合作夥伴分享資料。可在 iOS 設定管理追蹤，或在 Android 遊戲設定管理個人化廣告。拒絕後仍可遊玩，也可能看到廣告。"
+        ],
+        [
+          "選用分析",
+          "若提供 Google Analytics for Firebase，在您同意前會保持關閉。為了改善遊戲，此服務會使用應用程式執行個體 ID、裝置資訊、大略位置，以及遊戲、提示、廣告和購物事件。在設定中關閉即可停止收集並重設裝置上的分析資料。已上傳的資料適用 Google 的保留規定。"
+        ],
+        [
+          "購買與分享",
+          "iOS 雲端版由 Apple 處理付款。伺服器驗證已簽署的交易，並記錄交易雜湊值、商品、金幣數量、日期及帳號以防重複發放。Android 的購買由 Google Play 處理。本機版可能在裝置上保存交易雜湊值。分享結果時適用所選服務的規定。"
+        ],
+        [
+          "刪除帳號",
+          "測試期間暫停使用遊戲內刪除功能。目前請透過下方支援連結申請刪除，切勿公開個人資料。 功能啟用後，請按照下列步驟操作。 雲端帳號和同步資料會保留至帳號刪除為止，移除遊戲不會刪除帳號。在設定中開啟「我的帳號」，訪客請選「連結帳號」，再選「刪除帳號」並確認。Apple 可能要求重新驗證身分。收到伺服器確認才代表刪除完成。若無法操作，請保留遊戲並透過下方連結要求私下聯繫。完成後，個人資料、分數、進度及所有剩餘金幣（含購買的金幣）將永久刪除。為防重複發放，購買紀錄會與帳號解除連結後保留。商店紀錄和備份適用各服務商的保留政策。登出會保留帳號。"
+        ],
+        [
+          "網站和適用對象",
+          "GitHub Pages 會為安全目的記錄 IP 位址。遊戲並非針對未滿 13 歲兒童設計。"
+        ],
+        [
+          "隱私權請求",
+          "請透過公開支援頁面要求私下聯繫。貼文與 GitHub 使用者名稱會公開。請勿張貼個人資料、收據或驗證碼。如需查詢各服務商持有的資料，請使用以下連結。"
+        ]
+      ]
+    }
+  }
 }
